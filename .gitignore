@@ -1,0 +1,3 @@
+# Copies that can be made again: draw.py writes the SVG files, design.md is the source of the PDF
+diagrams/*.svg
+docs/design.pdf
