@@ -188,7 +188,7 @@ Only deaths with a cause on the SDG list count (ICD-10 codes I00–I99, C00–C9
 | [District borders](https://www.geoboundaries.org) | geoBoundaries, ODbL 1.0 | 3.9 MB | Districts in `area` |
 | [Airports and heliports](https://ourairports.com/data/) | OurAirports, public domain | 12.8 MB | `no_fly_zone` |
 
-**The health file needs cleaning.** The neighbourhood names "19 Mayıs" and "15 Temmuz" have turned into dates. Some rows marked as hospitals are not hospitals, and one hospital can have several rows. After cleaning we expect 1,055 family health centres and about 290 hospitals.
+**The health file needs cleaning.** The neighbourhood names "19 Mayıs" and "15 Temmuz" have turned into dates. Some rows marked as hospitals are not hospitals, and one hospital can have several rows. After cleaning we expect 1,054 family health centres and about 290 hospitals.
 
 **Neighbourhood borders are our estimate.** We found no open file with them, but we have about 20,000 points whose neighbourhood is known: health facilities and neighbourhood offices. Each place gets the neighbourhood of the nearest such point. We tested this on the health facilities, and it was right for 89%.
 
