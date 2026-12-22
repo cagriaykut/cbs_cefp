@@ -1,10 +1,10 @@
 # Data
 
-No data file is stored here yet. This page lists the five open files, the errors that the loading script has to fix, and the licences. We read every file on 22 December 2026 to find the errors.
+No data file is stored here yet. This page lists the five open files, the errors that the loading script has to fix, and the licences. I read every file on 22 December 2026 to find the errors.
 
 ## The files
 
-| File | Format | What we use |
+| File | Format | What I use |
 |---|---|---|
 | [Health institutions](https://data.ibb.gov.tr/dataset/istanbul-saglik-kurum-ve-kuruluslari-verisi), İBB | XLSX, 1.5 MB, 20,469 rows | Family health centres, hospitals, pharmacies, and the neighbourhood of every facility |
 | [Neighbourhood offices](https://data.ibb.gov.tr/dataset/muhtarlik-adres-bilgileri), İBB | GeoJSON, 0.4 MB, 984 points | Neighbourhood names |
@@ -40,10 +40,10 @@ Positions are stored as longitude and latitude (WGS 84, EPSG:4326). The loading 
 
 **Airports**
 
-- İstanbul is `iso_region` = `TR-34`, with 50 rows. We leave out two closed airports and one seaplane base.
+- İstanbul is `iso_region` = `TR-34`, with 50 rows. I leave out two closed airports and one seaplane base.
 
 ## Licences
 
-- **İBB Open Data License** ([text](https://data.ibb.gov.tr/license)): free to use and share if we name the source and link to the licence. It asks for this sentence: "Atıf 4.0 Uluslararası (CC BY 4.0) kapsamında lisanslanan kamu sektörü bilgilerini içerir."
-- **ODbL 1.0** ([text](https://opendatacommons.org/licenses/odbl/1-0/)): for the district borders, which come from OpenStreetMap. We must credit "© OpenStreetMap contributors". If we publish a database made from the borders, it must have the same licence.
+- **İBB Open Data License** ([text](https://data.ibb.gov.tr/license)): free to use and share if I name the source and link to the licence. It asks for this sentence: "Atıf 4.0 Uluslararası (CC BY 4.0) kapsamında lisanslanan kamu sektörü bilgilerini içerir."
+- **ODbL 1.0** ([text](https://opendatacommons.org/licenses/odbl/1-0/)): for the district borders, which come from OpenStreetMap. I must credit "© OpenStreetMap contributors". If I publish a database made from the borders, it must have the same licence.
 - **Public domain**: for the airports, with no conditions.

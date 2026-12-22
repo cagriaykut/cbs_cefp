@@ -2,7 +2,7 @@
 
 Final project for GMT 352 Geographical Information Systems, Department of Geomatics Engineering, Hacettepe University. Instructor: Dr. Berk Anbaroğlu.
 
-When someone's heart stops, every minute counts. This project designs a PostGIS database that finds the drone that can bring a defibrillator (AED) soonest without crossing a no-fly zone, alerts trained volunteers within 500 m and records every time. Health planners use those records to see where help comes too late and where the next drone base should go.
+When someone's heart stops, every minute counts. I designed a PostGIS database that finds the drone that can bring a defibrillator (AED) soonest without crossing a no-fly zone, alerts trained volunteers within 500 m and records every time. Health planners use those records to see where help comes too late and where the next drone base should go.
 
 The project is linked to **SDG indicator 3.4.1**: early deaths from heart disease, cancer, diabetes and chronic lung disease.
 
@@ -26,6 +26,6 @@ The project is linked to **SDG indicator 3.4.1**: early deaths from heart diseas
 ## Files
 
 - [docs/design.md](docs/design.md): the whole design in one document
-- [docs/sdg-investigation.md](docs/sdg-investigation.md): the indicators we compared and why we chose 3.4.1
+- [docs/sdg-investigation.md](docs/sdg-investigation.md): the indicators I compared and why I chose 3.4.1
 - [data/README.md](data/README.md): the five open data files, their known errors and their licences
 - [diagrams/draw.py](diagrams/draw.py): draws the four diagrams again with `python diagrams/draw.py`. It needs Python 3.8 or later and Chrome or Edge.

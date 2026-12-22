@@ -1,6 +1,6 @@
 # Design: defibrillator drones for İstanbul
 
-GMT 352 final project. Draft for review, 22 December 2026.
+GMT 352 final project. Draft, 22 December 2026.
 
 When someone's heart stops, this system chooses the drone that can reach them soonest without crossing a no-fly zone, alerts trained volunteers nearby, and records every time. Health planners use those records to see where help arrives too late and where the next drone base should go. The drone carries an AED (automated external defibrillator), a device that talks an untrained person through giving a shock.
 
@@ -10,11 +10,11 @@ When someone's heart stops, this system chooses the drone that can reach them so
 
 **The problem.** If a bystander gives CPR and a shock within the first 3–5 minutes, survival can be as high as 50–70% [1]. İstanbul's ambulance service says it reaches calls in 7–8 minutes in the city and within 30 minutes in rural areas [2]. In a study of about 1,000 patients at 28 Turkish centres, 61.3% of the arrests happened at home, 2.9% of patients got CPR from a bystander who was not a health worker, and 4.4% left hospital alive [3].
 
-**Our questions.** Which drone should fly to a given patient? How much time does it save over the ambulance? Where should the next base go?
+**My questions.** Which drone should fly to a given patient? How much time does it save over the ambulance? Where should the next base go?
 
 **SDG link.** Target 3.4 is to cut early deaths from non-communicable diseases by one third by 2030. Indicator 3.4.1 measures it: "Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease" [4]. It is defined as the chance that a 30-year-old dies of one of these diseases before turning 70.
 
-**How the system helps to measure it.** For every cardiac arrest we store age, sex, place, outcome and cause of death. Together with the official number of residents in each age group, this lets us apply WHO's own formula [5] and get the cardiac arrest part of 3.4.1 for each district, and for women and men separately. It is one part of the indicator. Cancer, diabetes and deaths inside hospital are not covered.
+**How the system helps to measure it.** For every cardiac arrest the database stores age, sex, place, outcome and cause of death. Together with the official number of residents in each age group, this is enough to apply WHO's own formula [5] and get the cardiac arrest part of 3.4.1 for each district, and for women and men separately. It is one part of the indicator. Cancer, diabetes and deaths inside hospital are not covered.
 
 **Type of process.** Smart city: emergency response.
 
@@ -43,7 +43,7 @@ Stakeholders who do not use the system themselves:
 
 ## 3. The mini-world
 
-İstanbul has 39 districts, and each district is divided into neighbourhoods. For every district we know how many people live there by year, sex and five-year age group. Hospitals and family health centres each stand in one neighbourhood.
+İstanbul has 39 districts, and each district is divided into neighbourhoods. The number of residents of every district is known by year, sex and five-year age group. Hospitals and family health centres each stand in one neighbourhood.
 
 A drone base is set up at a family health centre. An active base houses one or more drones. A drone carries at most one AED. After a delivery the AED stays with the patient, so the drone needs another one before it can fly again. This is why drone and AED are separate entities.
 
@@ -58,17 +58,17 @@ The ambulance crew takes the patient to a hospital if needed. It then reports wh
 | # | Rule | Where it comes from |
 |---|---|---|
 | R1 | Every suspected arrest gets at least one ambulance. A drone is extra help and never a replacement. | Swedish trial [1] |
-| R2 | The system picks the ready drone that can deliver soonest (the diagrams call it the "nearest" drone). If a closed zone lies across the straight path, the route goes round it. If the patient is inside a closed zone, or no route is in range, no drone goes and the reason is saved. | Our decision |
-| R3 | A drone is ready when its base is active, it is in service and not already on a mission, its battery is at least 80%, and it carries an AED with valid pads. It may launch when there is no rain, the wind is at most 8 m/s and the trip there and back is at most 12 km. | Wind, rain and range from [1]; battery level is our assumption |
+| R2 | The system picks the ready drone that can deliver soonest (the diagrams call it the "nearest" drone). If a closed zone lies across the straight path, the route goes round it. If the patient is inside a closed zone, or no route is in range, no drone goes and the reason is saved. | My decision |
+| R3 | A drone is ready when its base is active, it is in service and not already on a mission, its battery is at least 80%, and it carries an AED with valid pads. It may launch when there is no rain, the wind is at most 8 m/s and the trip there and back is at most 12 km. | Wind, rain and range from [1]; battery level is my assumption |
 | R4 | A licensed pilot controls every flight: confirms the launch, watches the drone, can step in at any moment, and lowers the AED. | Drone rules, Art. 7 and 15 [8] |
 | R5 | A flight notice with route, height, start and expected end is sent before take-off. The flight record is completed afterwards. | Drone rules, Art. 22 [8] |
 | R6 | The drone hovers at 30 m and lowers the AED. It does not land near people. | Swedish trial [1] |
 | R7 | Volunteers are alerted only within 500 m, and only with a valid first-aid certificate and their consent. | 500 m from [6] |
 | R8 | A caller who is alone stays with the patient, and a volunteer fetches the AED. If no volunteer comes, the dispatcher decides. | CPR should not be interrupted [7] |
-| R9 | A drone flies one mission at a time. | Our decision |
-| R10 | Times must be in order: call, request, take-off, delivery, pads attached, mission closed. | Our decision |
+| R9 | A drone flies one mission at a time. | My decision |
+| R10 | Times must be in order: call, request, take-off, delivery, pads attached, mission closed. | My decision |
 | R11 | No patient names or ID numbers are stored. A volunteer's place is rounded to 100 m. | Data protection law [10] |
-| R12 | The system finds the neighbourhood of an emergency from its coordinates. Nobody types it in. | Our decision |
+| R12 | The system finds the neighbourhood of an emergency from its coordinates. Nobody types it in. | My decision |
 
 ## 5. Requirements
 
@@ -89,11 +89,11 @@ The ambulance crew takes the patient to a hospital if needed. It then reports wh
 
 Quality requirements:
 
-- **Speed.** Choosing a drone takes less than 2 seconds. In our test on artificial points, the same kind of query matched 2,000 emergencies in 0.4 seconds.
+- **Speed.** Choosing a drone takes less than 2 seconds. In my test on artificial points, the same kind of query matched 2,000 emergencies in 0.4 seconds.
 - **Units.** All geometry is stored in EPSG:5254 (TUREF / TM30), so distances come out in metres.
 - **Repeatable.** Scripts rebuild the whole database, and a fixed random seed gives the same rows every time.
 - **Size.** Every table has at least 200 rows, as the brief asks.
-- **Privacy.** Maps we publish show neighbourhoods or districts, never exact patient points.
+- **Privacy.** Published maps show neighbourhoods or districts, never exact patient points.
 
 ## 6. Data model
 
@@ -109,7 +109,7 @@ Quality requirements:
 | `drone_base` | a place where drones stand, or a planned one | `health_facility` | 205 | artificial |
 | `drone` | one drone | `drone_base` | 220 | artificial |
 | `aed` | one defibrillator | `drone`, when it is fitted to one | 260 | artificial |
-| `no_fly_zone` | an area closed to our drones for a period | none | 347 | 47 real positions, 300 artificial |
+| `no_fly_zone` | an area closed to the drones for a period | none | 347 | 47 real positions, 300 artificial |
 | `emergency` | a call about a suspected arrest | `area` | about 25,000 | artificial |
 | `drone_mission` | one attempt to send a drone | `emergency`, `drone`, `aed` | about 25,000 | artificial |
 | `ambulance_run` | one ambulance sent to an emergency | `emergency`, `health_facility` (hospital) | about 25,000 | artificial |
@@ -162,11 +162,11 @@ Every geometry column has a spatial index (GiST).
 
 **Q1 and Q2 work together.** Q1 finds the quickest drone with a clear straight path. If a nearer drone was skipped because a zone is in its way, Q2 finds that drone's way round. The quicker of the two flies.
 
-**Expected minutes** are 1:20 to take off [1], plus route length divided by speed, plus 1:02 to lower the AED (our estimate from [1]).
+**Expected minutes** are 1:20 to take off [1], plus route length divided by speed, plus 1:02 to lower the AED (my estimate from [1]).
 
 **Five minutes** in Q5 is counted from the drone request. Take-off and lowering leave 158 seconds of flight, which is 2.1 km at 48 km/h.
 
-**Q6 scores a site** by two factors, each scaled from 0 to 1: how many treated arrests it would newly bring within 5 minutes, and how long the ambulance took to reach those arrests. In the city both count 50%. In rural districts the delay counts 80%. Both weightings come from the Scopus paper [7]. The two scores cannot be compared with each other, so there are two lists, city and rural, with up to ten sites each. A site closer than 2.1 km to a better one is skipped, so the sites do not overlap. "Rural" means fewer than 300 residents per km² (our assumption): Şile (64), Çatalca (71) and Silivri (276).
+**Q6 scores a site** by two factors, each scaled from 0 to 1: how many treated arrests it would newly bring within 5 minutes, and how long the ambulance took to reach those arrests. In the city both count 50%. In rural districts the delay counts 80%. Both weightings come from the Scopus paper [7]. The two scores cannot be compared with each other, so there are two lists, city and rural, with up to ten sites each. A site closer than 2.1 km to a better one is skipped, so the sites do not overlap. "Rural" means fewer than 300 residents per km² (my assumption): Şile (64), Çatalca (71) and Silivri (276).
 
 **Q7 follows WHO's steps** [5] for each of the eight age groups from 30–34 to 65–69:
 
@@ -188,9 +188,9 @@ Only deaths with a cause on the SDG list count (ICD-10 codes I00–I99, C00–C9
 | [District borders](https://www.geoboundaries.org) | geoBoundaries, ODbL 1.0 | 3.9 MB | Districts in `area` |
 | [Airports and heliports](https://ourairports.com/data/) | OurAirports, public domain | 12.8 MB | `no_fly_zone` |
 
-**The health file needs cleaning.** The neighbourhood names "19 Mayıs" and "15 Temmuz" have turned into dates. Some rows marked as hospitals are not hospitals, and one hospital can have several rows. After cleaning we expect 1,054 family health centres and about 290 hospitals.
+**The health file needs cleaning.** The neighbourhood names "19 Mayıs" and "15 Temmuz" have turned into dates. Some rows marked as hospitals are not hospitals, and one hospital can have several rows. After cleaning I expect 1,054 family health centres and about 290 hospitals.
 
-**Neighbourhood borders are our estimate.** We found no open file with them, but we have about 20,000 points whose neighbourhood is known: health facilities and neighbourhood offices. Each place gets the neighbourhood of the nearest such point. We tested this on the health facilities, and it was right for 89%.
+**Neighbourhood borders are my estimate.** I found no open file with them, but there are about 20,000 points whose neighbourhood is known: health facilities and neighbourhood offices. Each place gets the neighbourhood of the nearest such point. I tested this on the health facilities, and it was right for 89%.
 
 ### Artificial data: one year, 2025
 
@@ -200,24 +200,24 @@ Only deaths with a cause on the SDG list count (ICD-10 codes I00–I99, C00–C9
 | All calls about a suspected arrest | about 25,000: 35% treated arrests, 32.5% already dead when the crew arrives, 32.5% another condition | Shares from [1] |
 | Age and sex | average 67, standard deviation 15.2; 61.1% men | [3] |
 | Circumstances | 61.3% at home, 83.9% witnessed, 2.9% bystander CPR, 10.8% with a rhythm that a shock can treat | [3] |
-| Survival of treated arrests | 4.4%; we add no extra survival for drones | [3] |
+| Survival of treated arrests | 4.4%; I add no extra survival for drones | [3] |
 | Causes | 46.3% acute coronary syndrome, 24.5% unknown, the rest as in the study | [3] |
 | Call to drone request, request to take-off | medians 1:59 and 1:20 (minutes:seconds) | [1] |
 | Flight speed | median 48 km/h, half of the flights between 43 and 57 | [1] |
-| Lowering the AED | about 1 minute | Our estimate from [1] |
+| Lowering the AED | about 1 minute | My estimate from [1] |
 | No launch | bad weather 17%, cancelled 12%, technical fault 7% of calls | [1] |
 | Stopped after take-off | 19% of launches | [1] |
 | AED used before the ambulance came | one third of the treated arrests where the drone was first | [1] |
-| Ambulance arrival | median 7.5 minutes in the city, 20 in the three rural districts | City from [2]; rural is our assumption, because [2] only says "within 30" |
-| Bases, drones, AEDs | 205 (80 active, 100 planned, 25 closed), 220, 260 | Our assumption |
-| Volunteers | 2,000, of whom 35% accept an alert | Our assumption |
-| No-fly zones | 5 km around four airports, 1.5 km around one airfield, 300 m around 42 heliports, and 300 temporary zones lasting from 3 hours to 30 days | Positions real, sizes our assumption |
+| Ambulance arrival | median 7.5 minutes in the city, 20 in the three rural districts | City from [2]; rural is my assumption, because [2] only says "within 30" |
+| Bases, drones, AEDs | 205 (80 active, 100 planned, 25 closed), 220, 260 | My assumption |
+| Volunteers | 2,000, of whom 35% accept an alert | My assumption |
+| No-fly zones | 5 km around four airports, 1.5 km around one airfield, 300 m around 42 heliports, and 300 temporary zones lasting from 3 hours to 30 days | Positions real, sizes my assumption |
 
-**Where a call is placed.** We draw age and sex first, then a district in proportion to its residents of that age and sex, then a spot within 500 m of a random pharmacy there. Pharmacies stand where people live, so calls do not land in forests or the sea. Volunteers are placed the same way.
+**Where a call is placed.** I draw age and sex first, then a district in proportion to its residents of that age and sex, then a spot within 500 m of a random pharmacy there. Pharmacies stand where people live, so calls do not land in forests or the sea. Volunteers are placed the same way.
 
-**Differences we plant on purpose.** Each district gets a hidden risk between 0.7 and 1.3 times the average. Q7 has to find these differences again, so we can test the query against a known answer.
+**Differences I plant on purpose.** Each district gets a hidden risk between 0.7 and 1.3 times the average. Q7 has to find these differences again, so I can test the query against a known answer.
 
-**Dry run.** Before fixing these numbers we tried a simpler version on the real map, with 12,600 calls and 80 bases:
+**Dry run.** Before fixing these numbers I tried a simpler version on the real map, with 12,600 calls and 80 bases:
 
 | Result of the dry run | Share of calls |
 |---|---|
@@ -227,34 +227,34 @@ Only deaths with a cause on the SDG list count (ICD-10 codes I00–I99, C00–C9
 | Patient inside a temporary zone | 3% |
 | No base in range | 2% |
 
-An active base could reach 65% of calls in the city and 46% in rural districts within 5 minutes, so the planner has real gaps to look for. In Sweden, closed airspace and no-delivery zones stopped about 26% of calls [1], so our 19% inside a zone is not extreme.
+An active base could reach 65% of calls in the city and 46% in rural districts within 5 minutes, so the planner has real gaps to look for. In Sweden, closed airspace and no-delivery zones stopped about 26% of calls [1], so my 19% inside a zone is not extreme.
 
-## 10. What we take from the papers
+## 10. What I take from the papers
 
 **Main paper (Scopus): Claesson et al. 2016 [7].** They used GIS to choose drone sites in Stockholm County from 3,165 past arrests.
 
-| What they did or found | What we do with it |
+| What they did or found | What I do with it |
 |---|---|
 | Scored sites by two factors: where arrests happen and how late the ambulance comes | Q6 uses the same two factors |
 | In the city both factors counted 50%. In the countryside the ambulance delay counted 80% and the number of arrests 20% | Q6 uses the same weights |
 | The drone came first in 32% of city cases (1.5 minutes saved) and 93% of rural cases (19 minutes saved) | Q4 shows city and rural districts separately |
 | Releasing the AED from 3–4 m, or landing on flat ground, was safest; a parachute drifted in the wind | R6: no parachute. The drone hovers and lowers the AED, as in the later trial [1] |
-| Set the time from call to dispatch to zero | We store every time step, so this delay stays visible |
+| Set the time from call to dispatch to zero | I store every time step, so this delay stays visible |
 
 Other papers:
 
-- **Schierbeck et al. 2023 [1]** report real AED drone flights in Sweden. They give us the wind, rain and range limits, the hover height, the time of each step, and the reasons a drone does not go.
+- **Schierbeck et al. 2023 [1]** report real AED drone flights in Sweden. They are my source for the wind, rain and range limits, the hover height, the time of each step, and the reasons a drone does not go.
 - **Ringh et al. 2015 [6]** alerted volunteers within 500 m by phone, and CPR before the ambulance arrived rose from 48% to 62%. This is the basis of R7.
-- **Şener et al. 2024 [3]** describe Turkish patients. Our artificial patients follow their figures.
+- **Şener et al. 2024 [3]** describe Turkish patients. My artificial patients follow their figures.
 - **Anbaroğlu 2021 [11]**, "Drones in Healthcare", is still to be read before the report. Nothing here relies on it yet.
 
 ## 11. Law and ethics
 
-| Topic | What the rules say | What we do |
+| Topic | What the rules say | What I do |
 |---|---|---|
-| Permission to fly | Health services are not exempt. Outside green zones a flight needs permission from SHGM and the consent of the local governor (Art. 2 and 12 [8]) | We never route through a closed zone. A real launch would need these permissions first |
+| Permission to fly | Health services are not exempt. Outside green zones a flight needs permission from SHGM and the consent of the local governor (Art. 2 and 12 [8]) | The system never routes through a closed zone. A real launch would need these permissions first |
 | Pilot and drone | Flights beyond sight, over people or with cargo need the highest licence, P2 (Art. 15 [8]). A drone that flies more than 3 km away must be registered (Art. 11 [8]) | R4, and column `registration_no` |
-| Airspace | Long autonomous flights may only use drone corridors. "Autonomous" means that the pilot does not step in (Art. 7 and 14 [8]). Piloted flights beyond sight can use a reserved block of airspace (Art. 12 and 13 [8]) | Our flights have a pilot in control, so each base would need a reserved block. **This is our reading, and SHGM would have to confirm it** |
+| Airspace | Long autonomous flights may only use drone corridors. "Autonomous" means that the pilot does not step in (Art. 7 and 14 [8]). Piloted flights beyond sight can use a reserved block of airspace (Art. 12 and 13 [8]) | My flights have a pilot in control, so each base would need a reserved block. **This is my reading, and SHGM would have to confirm it** |
 | Flight notice | Route, height, start and expected end before each flight, and a record after it (Art. 22 [8]) | R5 |
 | Lost connection | The drone must fly to a safe recovery area or end the flight by itself (Art. 18 [8]) | State "Recovering" |
 | AED | It must be registered in the national system OED-Net and report its battery, tests and location. After use, its data go to the provincial health directorate (Art. 5, 7 and 8 [9]) | Columns `oednet_no`, `battery_pct` and `last_test_on`. The regulation does not mention AEDs carried by drones, so this is an open question too |
@@ -271,10 +271,10 @@ Ethical choices:
 
 ## 12. Limits
 
-- Drones, calls and volunteers are artificial. The results cannot tell us whether drones would save lives in İstanbul.
+- Drones, calls and volunteers are artificial. The results cannot show whether drones would save lives in İstanbul.
 - The SDG result covers only cardiac arrests outside hospital, and only deaths of known cause.
 - Neighbourhood borders are estimates.
-- The sizes of the no-fly zones are assumptions. The official zones are published in İHATTYS, and we do not have that data. Zones are flat areas without a height.
+- The sizes of the no-fly zones are assumptions. The official zones are published in İHATTYS, and I do not have that data. Zones are flat areas without a height.
 - Weather is drawn at random and does not come from measurements.
 - Volunteers' places are rounded, so a distance in Q3 can be up to 71 m off.
 - Left out: children under 8 and injuries (the Swedish trial left them out too), live tracking, a phone app, ambulance routing and costs.
