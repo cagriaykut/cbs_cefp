@@ -1,0 +1,985 @@
+name,district,address_neighbourhood,longitude,latitude
+Silahtarağa Mahalle Muhtarlığı,EYÜPSULTAN,SİLAHTARAĞA,28.940427,41.06099
+Şirintepe Mahalle Muhtarlığı,KAĞITHANE,ŞİRİNTEPE,28.990746,41.08794
+Yenidoğan Mahalle Muhtarlığı,BAYRAMPAŞA,ORTA,28.912974,41.034185
+Maslak Mahalle Muhtarlığı,SARIYER,MASLAK,29.014989,41.113386
+Vatan Mahalle Muhtarlığı,BAYRAMPAŞA,VATAN,28.907629,41.033215
+Yassıören Mahalle Muhtarlığı,ARNAVUTKÖY,YASSIÖREN,28.597807,41.235644
+Ahmediye Mahalle Muhtarlığı,BÜYÜKÇEKMECE,AHMEDİYE,28.515226,41.087385
+Yalıköy Mahalle Muhtarlığı,ÇATALCA,YALIKÖY,28.295942,41.477249
+Çayırbaşı Mahalle Muhtarlığı,SARIYER,ÇAYIRBAŞI,29.030941,41.155926
+Akşemseddin Mahalle Muhtarlığı,ESENYURT,AKŞEMSEDDİN,28.698553,41.018018
+Altıntepsi Mahalle Muhtarlığı,BAYRAMPAŞA,ALTINTEPSİ,28.901468,41.038863
+İsmetpaşa Mahalle Muhtarlığı,BAYRAMPAŞA,İSMET PAŞA,28.907801,41.042279
+Terazidere Mahalle Muhtarlığı,BAYRAMPAŞA,TERAZİDERE,28.901784,41.032891
+Orta Mahalle Muhtarlığı,BAYRAMPAŞA,ORTA,28.913081,41.034298
+Veliefendi Mahalle Muhtarlığı,ZEYTİNBURNU,VELİEFENDİ,28.897963,40.997273
+Güngören Merkez Mahalle Muhtarlığı,GÜNGÖREN,MERKEZ,28.871537,41.02358
+Merkezefendi Mahalle Muhtarlığı,ZEYTİNBURNU,MERKEZEFENDİ,28.913421,41.010534
+Yenidoğan Mahalle Muhtarlığı,ZEYTİNBURNU,YENİDOĞAN,28.906294,40.990369
+Mimar Sinan Mahalle Muhtarlığı,ESENLER,MİMAR SİNAN,28.889351,41.03414
+Telsiz Mahalle Muhtarlığı,ZEYTİNBURNU,TELSİZ,28.910607,41.002063
+Kazım Karabekir Mahalle Muhtarlığı,ESENLER,MENDERES,28.874937,41.044604
+Davutpaşa Mahalle Muhtarlığı,ESENLER,MİMAR SİNAN,28.889446,41.034241
+Nuri Paşa Mahalle Muhtarlığı,ZEYTİNBURNU,NURİPAŞA,28.900627,40.988941
+Kazlıçeşme Mahalle Muhtarlığı,ZEYTİNBURNU,KAZLIÇEŞME,28.915768,41.000635
+Silivrikapı Mahalle Muhtarlığı,FATİH,SÜMBÜL EFENDİ,28.928683,41.004013
+Genç Osman Mahalle Muhtarlığı,GÜNGÖREN,GENÇOSMAN,28.878832,41.02743
+Mevlanakapı Mahalle Muhtarlığı,FATİH,MEVLANAKAPI,28.925633,41.015589
+Demirtaş Mahalle Muhtarlığı,FATİH,HACI KADIN,28.960111,41.019319
+Sanayi Mahalle Muhtarlığı,GÜNGÖREN,SANAYİ,28.879833,41.018204
+Yavuz Sultan Selim Mahalle Muhtarlığı,FATİH,YAVUZ SULTAN SELİM,28.95448,41.025368
+Bağcılar Merkez Mahalle Muhtarlığı,BAĞCILAR,MERKEZ,28.859062,41.032548
+Molla Hüsrev Mahalle Muhtarlığı,FATİH,MOLLA HÜSREV,28.958822,41.015929
+Süleymaniye Mahalle Muhtarlığı,FATİH,SÜLEYMANİYE,28.961882,41.015104
+Feriköy Mahalle Muhtarlığı,ŞİŞLİ,FERİKÖY,28.978558,41.05026
+Menderes Mahalle Muhtarlığı,ESENLER,MENDERES,28.879786,41.042232
+İnönü Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,İNÖNÜ,28.796824,41.023141
+Cumhuriyet Mahalle Muhtarlığı,KARTAL,CUMHURİYET,29.22084,40.907518
+Karadeniz Mahalle Muhtarlığı,GAZİOSMANPAŞA,KARADENİZ,28.882044,41.081279
+Yenidoğan Mahalle Muhtarlığı,GAZİOSMANPAŞA,YENİDOĞAN,28.925633,41.057943
+Aydınlı Mahalle Muhtarlığı,TUZLA,AYDINLI,29.329885,40.870552
+Adil Mahalle Muhtarlığı,SULTANBEYLİ,ADİL,29.264442,40.979029
+Darlık Mahalle Muhtarlığı,ŞİLE,DARLIK,29.575455,41.042561
+Soğullu Mahalle Muhtarlığı,ŞİLE,SOĞULLU,29.821136,41.095499
+Kuloğlu Mahalle Muhtarlığı,BEYOĞLU,KATİPMUSTAFA ÇELEBİ,28.982251,41.033141
+Kordonboyu Mahalle Muhtarlığı,KARTAL,KORDONBOYU,29.190898,40.887402
+Kanarya Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,KANARYA,28.780769,41.009257
+Kınalıada Mahalle Muhtarlığı,ADALAR,KINALIADA,29.055251,40.910724
+Esentepe Mahalle Muhtarlığı,KARTAL,ESENTEPE,29.185394,40.90336
+Anadolu Mahalle Muhtarlığı,TUZLA,ANADOLU,29.375717,40.905703
+Harbiye Mahalle Muhtarlığı,ŞİŞLİ,TEŞVİKİYE,28.993117,41.05197
+Hekimbaşı Mahalle Muhtarlığı,ÜMRANİYE,HEKİMBAŞI,29.098473,41.061018
+Mimar Sinan Mahalle Muhtarlığı,EYÜPSULTAN,MİTHATPAŞA,28.913582,41.159669
+Kozyatağı Mahalle Muhtarlığı,KADIKÖY,KOZYATAĞI,29.098058,40.968432
+Yıldız Mahalle Muhtarlığı,BEŞİKTAŞ,YILDIZ,29.008944,41.042592
+Sırapınar Mahalle Muhtarlığı,ÇEKMEKÖY,SIRAPINAR,29.326428,41.100865
+Çavuşoğlu Mahalle Muhtarlığı,KARTAL,ÇAVUŞOĞLU,29.196848,40.889924
+Yalı Mahalle Muhtarlığı,KARTAL,YALI,29.220693,40.890316
+Güzelce Mahalle Muhtarlığı,BÜYÜKÇEKMECE,GÜZELCE,28.514744,41.00026
+Alkent 2000 Mahalle Muhtarlığı,BÜYÜKÇEKMECE,ALKENT 2000,28.623335,41.077615
+Ramazanoğlu Mahalle Muhtarlığı,PENDİK,RAMAZANOĞLU,29.286279,40.896049
+Selimpaşa Mahalle Muhtarlığı,SİLİVRİ,SELİMPAŞA,28.365595,41.055091
+Çamlık Mahalle Muhtarlığı,PENDİK,ÇAMLIK,29.284595,40.923575
+Sarıgazi Mahalle Muhtarlığı,SANCAKTEPE,SARIGAZİ,29.211286,41.005738
+Arapcami Mahalle Muhtarlığı,BEYOĞLU,ARAP CAMİ,28.971467,41.022532
+Ömer Avni Mahalle Muhtarlığı,BEYOĞLU,ÖMER AVNİ,28.99257,41.03531
+Sultan Ahmet Mahalle Muhtarlığı,FATİH,SULTAN AHMET,28.977203,41.003265
+Ballıca Mahalle Muhtarlığı,PENDİK,BALLICA,29.401516,40.990458
+Yeşilvadi Mahalle Muhtarlığı,ŞİLE,YEŞİLVADİ,29.475903,41.122577
+Paşabahçe Mahalle Muhtarlığı,BEYKOZ,PAŞABAHÇE,29.095556,41.115319
+Molla Gürani Mahalle Muhtarlığı,FATİH,MOLLA GÜRANİ,28.943513,41.013973
+Havaalanı Mahalle Muhtarlığı,ESENLER,ATIŞALANI,28.869654,41.058806
+Yalıköy Mahalle Muhtarlığı,BEYKOZ,YALIKÖY,29.085876,41.137508
+Hilal Mahalle Muhtarlığı,SANCAKTEPE,HİLAL,29.260808,41.021969
+Necip Fazıl Mahalle Muhtarlığı,SULTANBEYLİ,NECİP FAZIL,29.278175,40.94015
+Yukarı Mahalle Muhtarlığı,KARTAL,YUKARI,29.183796,40.892187
+Örnektepe Mahalle Muhtarlığı,BEYOĞLU,ÖRNEKTEPE,28.954784,41.054993
+Ovacık Mahalle Muhtarlığı,ŞİLE,OVACIK,29.617768,41.119417
+Söğütlüçeşme Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,SÖĞÜTLÜ ÇEŞME,28.785217,41.017576
+Bahçeşehir 1. Kısım Mahalle Muhtarlığı,BAŞAKŞEHİR,BAHÇEŞEHİR 1. KISIM,28.689154,41.062516
+Sümer Mahalle Muhtarlığı,ZEYTİNBURNU,SÜMER,28.896376,40.985746
+Doğancılı Mahalle Muhtarlığı,ŞİLE,DOĞANCILI,29.439566,41.193473
+Yenişehir Mahalle Muhtarlığı,BEYOĞLU,YENİŞEHİR,28.97768,41.042464
+İzzettin Mahalle Muhtarlığı,ÇATALCA,İZZETTİN,28.502454,41.177208
+Hürriyet Mahalle Muhtarlığı,BÜYÜKÇEKMECE,ULUS,28.548534,41.031538
+Mimar Kemalettin Mahalle Muhtarlığı,FATİH,MESİHPAŞA,28.95771,41.008553
+Ağaçdere Mahalle Muhtarlığı,ŞİLE,AĞAÇDERE,29.706791,41.041047
+Değirmenköy İsmetpaşa Mahalle Muhtarlığı,SİLİVRİ,DEĞİRMENKÖY FEVZİPAŞA,28.009586,41.098626
+Orhangazi Mahalle Muhtarlığı,ESENYURT,ORHAN GAZİ,28.658555,41.066825
+Işıklar Mahalle Muhtarlığı,EYÜPSULTAN,IŞIKLAR,28.826282,41.227136
+Karabeyli Mahalle Muhtarlığı,ŞİLE,KARABEYLİ,29.734003,41.105663
+Göktürk Merkez Mahalle Muhtarlığı,EYÜPSULTAN,GÖKTÜRK MERKEZ,28.889306,41.180746
+Harmandere Mahalle Muhtarlığı,PENDİK,HARMANDERE,29.322023,40.928222
+Dumlupınar Mahalle Muhtarlığı,KADIKÖY,EĞİTİM,29.057586,40.987522
+Hamidiye Mahalle Muhtarlığı,ÇEKMEKÖY,HAMİDİYE,29.186825,41.027315
+Büyük Çavuşlu Mahalle Muhtarlığı,SİLİVRİ,BÜYÜK ÇAVUŞLU,28.060304,41.238422
+Cennet Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,CENNET,28.783581,40.988571
+Küçük Kılıçlı Mahalle Muhtarlığı,SİLİVRİ,KÜÇÜK KILIÇLI,28.204605,41.131625
+Mehmet Akif Ersoy Mahalle Muhtarlığı,KAĞITHANE,MEHMET AKİF ERSOY,28.955054,41.058841
+Keçecipiri Mahalle Muhtarlığı,BEYOĞLU,KEÇECİ PİRİ,28.95463,41.041289
+Akören Mahalle Muhtarlığı,SİLİVRİ,AKÖREN,28.337451,41.198406
+Büyükkılıçlı Mahalle Muhtarlığı,SİLİVRİ,BÜYÜK KILIÇLI,28.189786,41.164135
+Kabakça Mahalle Muhtarlığı,ÇATALCA,KABAKÇA,28.369894,41.228633
+Yeşilova Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,YEŞİLOVA,28.786313,40.989479
+Çilingir Mahalle Muhtarlığı,ARNAVUTKÖY,ÇİLİNGİR,28.677345,41.187289
+Alipaşa Mahalle Muhtarlığı,SİLİVRİ,ALİPAŞA,28.220617,41.110831
+Firuzağa Mahalle Muhtarlığı,BEYOĞLU,FİRUZAĞA,28.981096,41.030383
+Merve Mahalle Muhtarlığı,SANCAKTEPE,MERVE,29.23924,41.006233
+Mareşal Fevzi Çakmak Mahalle Muhtarlığı,ARNAVUTKÖY,MAREŞAL FEVZİ ÇAKMAK,28.726101,41.199292
+Celaliye Mahalle Muhtarlığı,BÜYÜKÇEKMECE,CELALİYE,28.41675,41.051496
+Yeşilce Mahalle Muhtarlığı,KAĞITHANE,YEŞİLCE,28.997497,41.096311
+Seymen Mahalle Muhtarlığı,SİLİVRİ,SEYMEN,28.170463,41.156483
+Göçbeyli Mahalle Muhtarlığı,PENDİK,GÖÇBEYLİ,29.460145,40.9784
+Sultan Murat Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,YEŞİLOVA,28.785473,40.999209
+Altunizade Mahalle Muhtarlığı,ÜSKÜDAR,ALTUNİZADE,29.039263,41.024269
+Kemalpaşa Mahalle Muhtarlığı,BAĞCILAR,KEMALPAŞA,28.850706,41.049588
+Fetih Mahalle Muhtarlığı,ATAŞEHİR,FETİH,29.074761,41.005469
+Çengeldere Mahalle Muhtarlığı,BEYKOZ,ÇENGELDERE,29.14088,41.09084
+Kayabaşı Mahalle Muhtarlığı,BAŞAKŞEHİR,KAYABAŞI,28.759977,41.10526
+Poligon Mahalle Muhtarlığı,SARIYER,POLİGON,29.041019,41.116596
+Gümüşsuyu Mahalle Muhtarlığı,BEYOĞLU,GÜMÜŞSUYU,28.99054,41.035119
+İçmeler Mahalle Muhtarlığı,TUZLA,İÇMELER,29.306016,40.848974
+Mehmet Akif Ersoy Mahalle Muhtarlığı,ESENYURT,MEHMET AKİF ERSOY,28.666724,41.018846
+Hasanpaşa Mahalle Muhtarlığı,KADIKÖY,HASANPAŞA,29.037546,40.994731
+Eskişehir Mahalle Muhtarlığı,ŞİŞLİ,ESKİŞEHİR,28.97979,41.045988
+Yakuplu Merkez Mahalle Muhtarlığı,BEYLİKDÜZÜ,YAKUPLU,28.673277,40.997221
+Maden Mahalle Muhtarlığı,SARIYER,MADEN,29.053333,41.172639
+Eyüp Sultan Mahalle Muhtarlığı,SANCAKTEPE,EYÜP SULTAN,29.225991,40.986561
+Selimiye Mahalle Muhtarlığı,ÜSKÜDAR,SELİMİYE,29.017422,41.010586
+İcadiye Mahalle Muhtarlığı,ÜSKÜDAR,İCADİYE,29.034038,41.027083
+Esentepe Mahalle Muhtarlığı,SULTANGAZİ,ESENTEPE,28.88084,41.10119
+Katip Kasım Mahalle Muhtarlığı,FATİH,KATİP KASIM,28.953903,41.005504
+Yeşiltepe Mahalle Muhtarlığı,ZEYTİNBURNU,SÜMER,28.897977,40.991159
+Topçular Mahalle Muhtarlığı,EYÜPSULTAN,TOPÇULAR,28.922442,41.04161
+Yeşilkent Mahalle Muhtarlığı,AVCILAR,YEŞİLKENT,28.707029,41.033585
+Topağacı Mahalle Muhtarlığı,ÜMRANİYE,TOPAĞACI,29.100011,41.050801
+Zekeriyaköy Mahalle Muhtarlığı,SARIYER,ZEKERİYAKÖY,29.028844,41.19675
+Atakent Mahalle Muhtarlığı,ÜMRANİYE,ATAKENT,29.104501,41.016872
+Yeşilbağlar Mahalle Muhtarlığı,PENDİK,YEŞİLBAĞLAR,29.226003,40.894096
+Acıbadem Mahalle Muhtarlığı,KADIKÖY,ACIBADEM,29.03699,40.998869
+Mehmet Nesih Özmen Mahalle Muhtarlığı,GÜNGÖREN,MEHMET NESİH ÖZMEN,28.890721,41.013375
+Yayla Mahalle Muhtarlığı,TUZLA,YAYLA,29.308332,40.831613
+Koşuyolu Mahalle Muhtarlığı,KADIKÖY,KOŞUYOLU,29.035656,41.008932
+Zümrütevler Mahalle Muhtarlığı,MALTEPE,ZÜMRÜTEVLER,29.147617,40.9318
+Şeyhli Mahalle Muhtarlığı,PENDİK,ŞEYHLİ,29.284452,40.90681
+Camiikebir Mahallesi Muhtarlığı,BEYOĞLU,CAMİİKEBİR,28.966338,41.03275
+Velibaba Mahalle Muhtarlığı,PENDİK,VELİBABA,29.257334,40.901944
+Haseki Sultan Mahalle Muhtarlığı,FATİH,HASEKİ SULTAN,28.942779,41.010232
+Altıntepe Mahalle Muhtarlığı,MALTEPE,ALTINTEPE,29.10117,40.951569
+Yarımburgaz Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,YARIMBURGAZ,28.754119,41.04973
+Nişanca Mahalle Muhtarlığı,FATİH,NİŞANCA,28.958596,41.005154
+Madenler Mahalle Muhtarlığı,ÜMRANİYE,MADENLER,29.185784,41.011818
+Demirciköy Mahalle Muhtarlığı,SARIYER,DEMİRCİKÖY,29.056388,41.235383
+Taşdelen Mahalle Muhtarlığı,ÇEKMEKÖY,TAŞDELEN,29.231305,41.032146
+Baklacı Mahalle Muhtarlığı,BEYKOZ,BAKLACI,29.145418,41.06545
+Mimaroba Mahalle Muhtarlığı,BÜYÜKÇEKMECE,MİMAROBA,28.541967,41.00164
+Kuleli Mahalle Muhtarlığı,ÜSKÜDAR,KANDİLLİ,29.05296,41.061335
+İstasyon Mahalle Muhtarlığı,TUZLA,İSTASYON,29.321224,40.829442
+Aydınevler Mahalle Muhtarlığı,MALTEPE,AYDINEVLER,29.123282,40.949374
+Ahmet Yesevi Mahalle Muhtarlığı,PENDİK,AHMET YESEVİ,29.303482,40.866909
+Selami Ali Mahalle Muhtarlığı,ÜSKÜDAR,MURATREİS,29.033564,41.023566
+Duatepe Mahalle Muhtarlığı,ŞİŞLİ,DUATEPE,28.980787,41.053269
+Tarabya Mahalle Muhtarlığı,SARIYER,TARABYA,29.052752,41.137441
+Göztepe Mahalle Muhtarlığı,BEYKOZ,GÖZTEPE,29.076401,41.079755
+Kaptanpaşa Mahalle Muhtarlığı,BEYOĞLU,KAPTANPAŞA,28.962286,41.041568
+Bahçeköy Yeni Mahalle Muhtarlığı,SARIYER,BAHÇEKÖY YENİMAHALLE,28.993967,41.180006
+Çavuş Mahalle Muhtarlığı,ŞİLE,ÇAVUŞ,29.606812,41.173241
+Esenyalı Mahalle Muhtarlığı,PENDİK,ESENYALI,29.295083,40.862343
+Eski Habibler Mahalle Muhtarlığı,SULTANGAZİ,ESKİ HABİPLER,28.83279,41.132558
+İdealtepe Mahalle Muhtarlığı,MALTEPE,İDEALTEPE,29.121805,40.941045
+Namık Kemal Mahalle Muhtarlığı,ESENYURT,ZAFER,28.690016,41.014888
+Akat Mahalle Muhtarlığı,BEŞİKTAŞ,AKAT,29.026136,41.081222
+Caddebostan Mahalle Muhtarlığı,KADIKÖY,CADDEBOSTAN,29.061621,40.968781
+Ambarlı Mahalle Muhtarlığı,AVCILAR,AMBARLI,28.715916,40.973092
+Soğanlık Yeni Mahalle Muhtarlığı,KARTAL,SOĞANLIK YENİ,29.193371,40.917601
+Ünalan Mahalle Muhtarlığı,ÜSKÜDAR,ÜNALAN,29.069248,41.00166
+Akşemsettin Mahalle Muhtarlığı,FATİH,AKŞEMSETTİN,28.944007,41.021077
+Sultantepe Mahalle Muhtarlığı,ÜSKÜDAR,SULTANTEPE,29.021055,41.028342
+19 Mayıs Mahalle Muhtarlığı,ŞİŞLİ,19 MAYIS,28.991473,41.059077
+Bahçelievler Mahalle Muhtarlığı,BAHÇELİEVLER,BAHÇELİEVLER,28.864478,41.004186
+Fevzi Çakmak Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,FEVZİ ÇAKMAK,28.789144,41.006707
+Bağlar Mahalle Muhtarlığı,BAĞCILAR,BAĞLAR,28.828414,41.026091
+Kazım Karabekir Mahalle Muhtarlığı,GAZİOSMANPAŞA,KAZIM KARABEKİR,28.911574,41.077794
+Mimar Sinan Mahalle Muhtarlığı,TUZLA,MİMAR SİNAN,29.359845,40.840406
+Yunus Emre Mahalle Muhtarlığı,SANCAKTEPE,YUNUS EMRE,29.24919,41.020028
+Balmumcu Mahalle Muhtarlığı,BEŞİKTAŞ,BALMUMCU,29.014838,41.059354
+Yunus Mahalle Muhtarlığı,KARTAL,YUNUS,29.216578,40.889384
+Ahmediye Mahalle Muhtarlığı,ÜSKÜDAR,AHMEDİYE,29.018192,41.016486
+Atatürk Mahalle Muhtarlığı,BÜYÜKÇEKMECE,ATATÜRK,28.602179,41.011304
+Hürriyet Mahalle Muhtarlığı,GAZİOSMANPAŞA,HÜRRİYET,28.900149,41.069068
+Güzelyalı Mahalle Muhtarlığı,PENDİK,GÜZELYALI,29.280409,40.859715
+Atatürk Mahalle Muhtarlığı,SANCAKTEPE,ATATÜRK,29.227174,41.012166
+Valide - I Atik Mahalle Muhtarlığı,ÜSKÜDAR,VALİDE-İ ATİK,29.025867,41.019303
+Piri Reis Mahalle Muhtarlığı,ESENYURT,PİRİ REİS,28.648974,41.019437
+Yıldıztepe Mahalle Muhtarlığı,BAĞCILAR,YILDIZTEPE,28.849613,41.024198
+Mehmet Akif Mahalle Muhtarlığı,ÇEKMEKÖY,MEHMET AKİF,29.184716,41.018569
+Orhan Gazi Mahalle Muhtarlığı,SULTANBEYLİ,ORHANGAZİ,29.286735,40.940264
+Konaklar Mahalle Muhtarlığı,BEŞİKTAŞ,KONAKLAR,29.010355,41.089177
+Ertuğrul Gazi Mahalle Muhtarlığı,PENDİK,ERTUĞRUL GAZİ,29.261587,40.919539
+Sururi Mahalle Muhtarlığı,BEYOĞLU,SURURİ MEHMET EFENDİ,28.972454,41.036771
+Cumhuriyet Mahalle Muhtarlığı,SİLİVRİ,ALİBEY,28.250114,41.07209
+Yenişehir Mahalle Muhtarlığı,PENDİK,YENİŞEHİR,29.301708,40.924986
+Şenlikköy Mahalle Muhtarlığı,BAKIRKÖY,ŞENLİKKÖY,28.793378,40.980539
+Çanta Balaban Mahalle Muhtarlığı,SİLİVRİ,ÇANTA SANCAKTEPE,28.083333,41.079946
+Ptt Evleri Mahalle Muhtarlığı,SARIYER,PTT EVLERİ,29.022522,41.155475
+Şuayipli Mahalle Muhtarlığı,ŞİLE,ŞUAYİPLİ,29.801168,41.133147
+Elmalıkent Mahalle Muhtarlığı,ÜMRANİYE,ELMALIKENT,29.09619,41.034505
+Atatürk Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,ATATÜRK,28.798924,41.052754
+Soğanlık Orta Mahalle Muhtarlığı,KARTAL,ORTA,29.201998,40.914472
+Sakızağacı Mahalle Muhtarlığı,BAKIRKÖY,SAKIZAĞACI,28.880687,40.977833
+Yenimahalle Mahalle Muhtarlığı,BÜYÜKÇEKMECE,YENİMAHALLE,28.474464,41.02187
+Barbaros Mahalle Muhtarlığı,ATAŞEHİR,BARBAROS,29.096736,40.993682
+Hırka-İ Şerif Mahalle Muhtarlığı,FATİH,HIRKA-İ ŞERİF,28.93914,41.023386
+Beşyol Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,BEŞYOL,28.79752,40.994911
+Mecidiyeköy Mahalle Muhtarlığı,ŞİŞLİ,MECİDİYEKÖY,28.998634,41.069283
+İzzetpaşa Çiftliği Mahalle Muhtarlığı,ŞİŞLİ,İZZET PAŞA,28.987688,41.06745
+Feyzullah Mahalle Muhtarlığı,MALTEPE,FEYZULLAH,29.127157,40.927194
+Merdivenköy Mahalle Muhtarlığı,KADIKÖY,MERDİVENKÖY,29.069298,40.982241
+Nisbetiye Mahalle Muhtarlığı,BEŞİKTAŞ,NİSBETİYE,29.029002,41.071182
+Yavuztürk Mahalle Muhtarlığı,ÜSKÜDAR,YAVUZTÜRK,29.081618,41.032168
+Karaca Mahalle Muhtarlığı,ŞİLE,KARACAKÖY,29.768872,41.151856
+Erenköy Mahalle Muhtarlığı,KADIKÖY,ERENKÖY,29.073668,40.97746
+Kayışdağı Mahalle Muhtarlığı,ATAŞEHİR,KAYIŞDAĞI,29.147782,40.981263
+Darüşşafaka Mahalle Muhtarlığı,SARIYER,DARÜŞŞAFAKA,29.03506,41.124555
+Tatlısu Mahalle Muhtarlığı,ÜMRANİYE,TATLISU,29.134167,41.003509
+Küçükyalı Merkez Mahalle Muhtarlığı,MALTEPE,KÜÇÜKYALI MERKEZ,29.114544,40.949216
+Bostan Mahalle Muhtarlığı,BEYOĞLU,BOSTAN,28.975104,41.037845
+Karayolları Mahalle Muhtarlığı,GAZİOSMANPAŞA,KARAYOLLARI,28.895755,41.088185
+Yenigün Mahalle Muhtarlığı,BAĞCILAR,YENİGÜN,28.858911,41.021441
+Feneryolu Mahalle Muhtarlığı,KADIKÖY,FENERYOLU,29.048353,40.984758
+Gümüşyaka Mahalle Muhtarlığı,SİLİVRİ,GÜMÜŞYAKA,28.041523,41.04661
+Ortaköy Mahalle Muhtarlığı,BEŞİKTAŞ,ORTAKÖY,29.027704,41.051494
+Yeni Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,YENİ MAHALLE,28.776949,40.997365
+Aydıntepe Mahalle Muhtarlığı,TUZLA,AYDINTEPE,29.299033,40.85248
+Şehsuvarbey Mahalle Muhtarlığı,FATİH,ŞEHSUVAR BEY,28.968585,41.004442
+Kireçburnu Mahalle Muhtarlığı,SARIYER,KİREÇBURNU,29.047948,41.142016
+Bahçelievler Mahalle Muhtarlığı,PENDİK,BAHÇELİEVLER,29.235981,40.885377
+Şahintepe Mahalle Muhtarlığı,BAŞAKŞEHİR,ŞAHİNTEPE,28.726506,41.072388
+Safa Mahalle Muhtarlığı,SANCAKTEPE,SAFA,29.247896,41.008702
+Yeşilköy Mahalle Muhtarlığı,BAKIRKÖY,YEŞİLKÖY,28.824816,40.959901
+Veysel Karani Mahalle Muhtarlığı,SANCAKTEPE,VEYSEL KARANİ,29.23798,40.964475
+Örnek Mahalle Muhtarlığı,ATAŞEHİR,ÖRNEK,29.077948,40.998526
+Küçüksu Mahalle Muhtarlığı,ÜSKÜDAR,KÜÇÜKSU,29.065711,41.069313
+Kadımehmet Mahalle Muhtarlığı,BEYOĞLU,KADIMEHMET EFENDİ,28.963849,41.034041
+Kavacık Mahalle Muhtarlığı,BEYKOZ,KAVACIK,29.083319,41.09285
+Zeynep Kamil Mahalle Muhtarlığı,ÜSKÜDAR,ZEYNEP KAMİL,29.024478,41.014412
+İstinye Mahalle Muhtarlığı,SARIYER,İSTİNYE,29.050684,41.118735
+Sahil Mahalle Muhtarlığı,BEYLİKDÜZÜ,SAHİL,28.64052,40.964581
+Tantavi Mahalle Muhtarlığı,ÜMRANİYE,TANTAVİ,29.086419,41.029611
+Osmangazi Mahalle Muhtarlığı,SANCAKTEPE,OSMANGAZİ,29.232752,40.983337
+Seyrantepe Mahalle Muhtarlığı,KAĞITHANE,SEYRANTEPE,28.995571,41.097439
+Fatih Sultan Mehmet Mahalle Muhtarlığı,SARIYER,FATİH SULTAN MEHMET,29.035334,41.09259
+Atatürk Mahalle Muhtarlığı,ATAŞEHİR,ATATÜRK,29.123644,40.990645
+Kartaltepe Mahalle Muhtarlığı,BAYRAMPAŞA,KARTALTEPE,28.903979,41.055858
+Şerifali Mahalle Muhtarlığı,ÜMRANİYE,ŞERİFALİ,29.145084,41.003192
+Topselvi Mahalle Muhtarlığı,KARTAL,YUNUS,29.212813,40.895723
+Levent Mahalle Muhtarlığı,BEŞİKTAŞ,LEVENT,29.015847,41.077633
+Cumhuriyet Mahalle Muhtarlığı,SULTANGAZİ,CUMHURİYET,28.876294,41.086483
+Hürriyet Mahalle Muhtarlığı,BAĞCILAR,HÜRRİYET,28.833318,41.028724
+Kurtköy Mahalle Muhtarlığı,PENDİK,KURTKÖY,29.297978,40.912101
+Tepeören Mahalle Muhtarlığı,TUZLA,TEPEÖREN,29.388581,40.9102
+Esenşehir Mahalle Muhtarlığı,ÜMRANİYE,ESENŞEHİR,29.167332,41.009391
+Cevizli Mahalle Muhtarlığı,MALTEPE,CEVİZLİ,29.153373,40.919176
+Reşadiye Mahalle Muhtarlığı,ÇEKMEKÖY,REŞADİYE,29.250004,41.079781
+Çatma Mescit Mahalle Muhtarlığı,BEYOĞLU,ÇATMA MESCİT,28.971447,41.032126
+Gülsuyu Mahalle Muhtarlığı,MALTEPE,GÜLSUYU,29.155068,40.928701
+Dereağzı Mahalle Muhtarlığı,BEYLİKDÜZÜ,DEREAĞZI,28.616506,40.987453
+Cumhuriyet Mahalle Muhtarlığı,ÇEKMEKÖY,CUMHURİYET,29.228887,41.020268
+Asmalı Mescit Mahalle Muhtarlığı,BEYOĞLU,ASMALI MESCİT,28.974999,41.030303
+Pürtelaş Hasan Efendi Mahalle Muhtarlığı,BEYOĞLU,CİHANGİR,28.986013,41.031895
+Emekyemez Mahalle Muhtarlığı,BEYOĞLU,EMEKYEMEZ,28.970888,41.026491
+Fatih Mahalle Muhtarlığı,PENDİK,FATİH,29.298888,40.866875
+Ahmet Yesevi Mahalle Muhtarlığı,SULTANBEYLİ,AHMET YESEVİ,29.274045,40.973055
+Subaşı Mahalle Muhtarlığı,ÇATALCA,SUBAŞI,28.455024,41.222053
+Cumhuriyet Mahalle Muhtarlığı,ÜSKÜDAR,CUMHURİYET,29.081101,41.014363
+Mimar Sinan Mahalle Muhtarlığı,SİLİVRİ,PİRİ MEHMET PAŞA,28.2444,41.074757
+Kamiloba Mahalle Muhtarlığı,BÜYÜKÇEKMECE,KAMİLOBA,28.435271,41.043186
+Pirimehmet Paşa Mahalle Muhtarlığı,BEYOĞLU,PİRİPAŞA,28.951127,41.044116
+Gültepe Mahalle Muhtarlığı,KAĞITHANE,GÜLTEPE,28.994257,41.080294
+Alemdağ Mahalle Muhtarlığı,ÇEKMEKÖY,ALEMDAĞ,29.237002,41.050298
+Adem Yavuz Mahalle Muhtarlığı,ÜMRANİYE,ADEM YAVUZ,29.155944,41.020074
+Tozkoparan Mahalle Muhtarlığı,GÜNGÖREN,TOZKOPARAN,28.896266,41.016104
+Burhaniye Mahalle Muhtarlığı,ÜSKÜDAR,BURHANİYE,29.058333,41.02867
+Gülbahar Mahalle Muhtarlığı,ŞİŞLİ,GÜLBAHAR,28.999351,41.071345
+Cevizli Mahalle Muhtarlığı,KARTAL,CEVİZLİ,29.168618,40.911583
+Zerzevatçı Mahalle Muhtarlığı,BEYKOZ,ZERZAVATÇI,29.159297,41.127654
+Kumbaba Mahalle Muhtarlığı,ŞİLE,KUMBABA,29.577383,41.166551
+Mecidiye Mahalle Muhtarlığı,BEŞİKTAŞ,MECİDİYE,29.022474,41.055257
+Esenevler Mahalle Muhtarlığı,ÜMRANİYE,ESENEVLER,29.092662,41.015882
+Beylerbeyi Mahalle Muhtarlığı,ÜSKÜDAR,BEYLERBEYİ,29.042996,41.042915
+Esentepe Mahalle Muhtarlığı,EYÜPSULTAN,ESENTEPE,28.94008,41.06845
+Yavuz Selim Mahalle Muhtarlığı,SULTANBEYLİ,YAVUZ SELİM,29.279717,40.949686
+Çınar Mahalle Muhtarlığı,BAĞCILAR,ÇINAR,28.861037,41.03599
+Kulaksız Mahalle Muhtarlığı,BEYOĞLU,KULAKSIZ,28.963577,41.037372
+Güngören Mahalle Muhtarlığı,ÇEKMEKÖY,GÜNGÖREN,29.219305,41.024203
+Esatpaşa Mahalle Muhtarlığı,ATAŞEHİR,ESATPAŞA,29.085617,41.001109
+Yavuz Sinan Mahalle Muhtarlığı,FATİH,YAVUZ SİNAN,28.96362,41.019952
+Ağva Merkez Mahalle Muhtarlığı,ŞİLE,AĞVA MERKEZ,29.854264,41.137746
+Bostancı Mahalle Muhtarlığı,KADIKÖY,BOSTANCI,29.096213,40.953773
+Akçakese Mahalle Muhtarlığı,ŞİLE,AKÇAKESE,29.717774,41.142684
+Mevlana Mahalle Muhtarlığı,GAZİOSMANPAŞA,MEVLANA,28.912591,41.084986
+Orta Mahalle Muhtarlığı,TUZLA,ORTA,29.378623,40.904553
+Seyitnizam Mahalle Muhtarlığı,ZEYTİNBURNU,SEYİTNİZAM,28.907509,41.004994
+Yayla Mahalle Muhtarlığı,SULTANGAZİ,YAYLA,28.853386,41.148388
+Kemaltürkler Mahalle Muhtarlığı,SANCAKTEPE,KEMAL TÜRKLER,29.217866,41.004294
+Fatih Mahalle Muhtarlığı,SİLİVRİ,FATİH,28.246916,41.072842
+Esentepe Mahalle Muhtarlığı,ŞİŞLİ,ESENTEPE,29.009531,41.065732
+Yavuz Selim Mahalle Muhtarlığı,BAĞCILAR,YAVUZ SELİM,28.851755,41.038427
+Atakent Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,ATAKENT,28.792912,41.048898
+Dumlupınar Mahalle Muhtarlığı,ÜMRANİYE,DUMLUPINAR,29.091453,41.050094
+Yeşilbayır Mahalle Muhtarlığı,ARNAVUTKÖY,YEŞİLBAYIR,28.608096,41.130141
+Sapan Bağları Mahalle Muhtarlığı,PENDİK,SAPAN BAĞLARI,29.22162,40.887379
+Baltalimanı Mahalle Muhtarlığı,SARIYER,BALTALİMANI,29.049205,41.096973
+Esenkent Mahalle Muhtarlığı,ÜMRANİYE,ESENKENT,29.186797,41.001784
+Anadolu Feneri Mahalle Muhtarlığı,BEYKOZ,ANADOLUFENERİ,29.154064,41.216438
+Küçük Ayasofya Mahalle Muhtarlığı,FATİH,KÜÇÜK AYASOFYA,28.973602,41.003832
+Zühtüpaşa Mahalle Muhtarlığı,KADIKÖY,ZÜHTÜPAŞA,29.041792,40.985023
+Oruçreis Mahalle Muhtarlığı,ESENLER,ORUÇREİS,28.856147,41.062428
+Petrol İş Mahalle Muhtarlığı,KARTAL,PETROL İŞ,29.178946,40.89608
+Sultançiftliği Mahalle Muhtarlığı,ÇEKMEKÖY,SULTANÇİFTLİĞİ,29.224063,41.031903
+Nurtepe Mahalle Muhtarlığı,KAĞITHANE,NURTEPE,28.962714,41.07749
+Yayalar Mahalle Muhtarlığı,PENDİK,YAYALAR,29.26472,40.905208
+Yenikent Mahalle Muhtarlığı,ESENYURT,SULTANİYE,28.68409,41.036491
+Ayazağa Mahalle Muhtarlığı,SARIYER,AYAZAĞA,29.00105,41.116673
+Sahrayıcedit Mahalle Muhtarlığı,KADIKÖY,SAHRAYICEDİT,29.083185,40.984961
+Göksu Mahalle Muhtarlığı,BEYKOZ,GÖKSU,29.074756,41.079368
+Tuna Mahalle Muhtarlığı,ESENLER,TUNA,28.860002,41.050817
+Fatih Mahalle Muhtarlığı,SULTANBEYLİ,FATİH,29.271759,40.955676
+Denizköşkler Mahalle Muhtarlığı,AVCILAR,DENİZKÖŞKLER,28.738116,40.977171
+Altınşehir Mahalle Muhtarlığı,ÜMRANİYE,ALTINŞEHİR,29.141621,41.012651
+Demirkapı Mahalle Muhtarlığı,BAĞCILAR,DEMİRKAPI,28.840146,41.051111
+Kocasinan Mahalle Muhtarlığı,BAHÇELİEVLER,KOCASİNAN MERKEZ,28.84234,41.018001
+Namık Kemal Mahalle Muhtarlığı,ÜMRANİYE,NAMIK KEMAL,29.091976,41.023253
+Ergenekon Mahalle Muhtarlığı,ŞİŞLİ,ERGENEKON,28.985037,41.046819
+Merkez Mahalle Muhtarlığı,KAĞITHANE,MERKEZ,28.971054,41.082116
+Harmantepe Mahalle Muhtarlığı,KAĞITHANE,HARMANTEPE,28.990496,41.081033
+Hamidiye Mahalle Muhtarlığı,KAĞITHANE,HAMİDİYE,28.969959,41.094784
+Pazariçi Mahalle Muhtarlığı,EYÜPSULTAN,MERKEZ,28.933124,41.057428
+Kurna Mahalle Muhtarlığı,PENDİK,KURNA,29.334941,40.95548
+İnönü Mahalle Muhtarlığı,ATAŞEHİR,İNÖNÜ,29.14805,40.97533
+Çiftlik Mahalle Muhtarlığı,BEYKOZ,ÇAVUŞBAŞI ÇİFTLİK,29.140898,41.080517
+Hasanpaşa Mahalle Muhtarlığı,SULTANBEYLİ,HASANPAŞA,29.250067,40.968945
+Cumhuriyet Mahalle Muhtarlığı,BEYLİKDÜZÜ,CUMHURİYET,28.641263,41.009698
+Gazitepe Mahalle Muhtarlığı,SİLİVRİ,GAZİTEPE,28.322789,41.128109
+Huzur Mahalle Muhtarlığı,ÜMRANİYE,HUZUR,29.161978,41.027889
+Tokatköy Mahalle Muhtarlığı,BEYKOZ,TOKATKÖY,29.089614,41.150905
+Orhangazi Mahalle Muhtarlığı,PENDİK,ORHANGAZİ,29.287379,40.866535
+Çınardere Mahalle Muhtarlığı,PENDİK,ÇINARDERE,29.240538,40.894468
+Mahmutbey Merkez Mahalle Muhtarlığı,BAĞCILAR,MAHMUTBEY,28.825779,41.053493
+Zeytinlik Mahalle Muhtarlığı,BAKIRKÖY,ATAKÖY 1. KISIM,28.872317,40.975187
+Barbaros Mahalle Muhtarlığı,ÜSKÜDAR,BARBAROS,29.031712,41.014706
+Esenkent Mahalle Muhtarlığı,MALTEPE,ESENKENT,29.167691,40.927096
+Soğukpınar Mahalle Muhtarlığı,ÇEKMEKÖY,SOĞUKPINAR,29.232625,41.023315
+Fevzi Çakmak Mahalle Muhtarlığı,BAHÇELİEVLER,FEVZİ ÇAKMAK,28.834455,40.996139
+Evliya Çelebi Mahalle Muhtarlığı,TUZLA,EVLİYA ÇELEBİ,29.300158,40.841563
+Çayırbaşı Mahalle Muhtarlığı,ŞİLE,ÇAYIRBAŞI,29.645456,41.149853
+Değirmençayırı Mahalle Muhtarlığı,ŞİLE,DEĞİRMENÇAYIRI,29.661153,40.977034
+Levazım Mahalle Muhtarlığı,BEŞİKTAŞ,LEVAZIM,29.019045,41.064088
+Mevlana Mahalle Muhtarlığı,ATAŞEHİR,MEVLANA,29.155413,40.990942
+Aşık Veysel Mahalle Muhtarlığı,ATAŞEHİR,MUSTAFA KEMAL,29.092949,41.003071
+Teşvikiye Mahalle Muhtarlığı,ŞİŞLİ,TEŞVİKİYE,28.993131,41.051979
+Üniversite Mahalle Muhtarlığı,AVCILAR,ÜNİVERSİTE,28.712767,40.996174
+Cihangir Mahalle Muhtarlığı,AVCILAR,CİHANGİR,28.711361,40.988201
+Yunus Emre Mahalle Muhtarlığı,SULTANGAZİ,YUNUS EMRE,28.890481,41.09721
+Çırpıcı Mahalle Muhtarlığı,ZEYTİNBURNU,ÇIRPICI,28.896264,40.999817
+Kanlıca Mahalle Muhtarlığı,BEYKOZ,KANLICA,29.065615,41.100277
+Ekşioğlu Mahalle Muhtarlığı,ÇEKMEKÖY,EKŞİOĞLU,29.234715,41.032873
+Kirazlıdere Mahalle Muhtarlığı,ÇEKMEKÖY,KİRAZLIDERE,29.215286,41.018177
+Üvezli Mahalle Muhtarlığı,ŞİLE,ÜVEZLİ,29.445241,41.114315
+Sarıgöl Mahalle Muhtarlığı,GAZİOSMANPAŞA,SARIGÖL,28.916687,41.059972
+Gürsel Mahalle Muhtarlığı,KAĞITHANE,GÜRSEL,28.972143,41.071122
+Dizdariye Mahalle Muhtarlığı,BÜYÜKÇEKMECE,DİZDARİYE,28.576687,41.02077
+Soğanlı Mahalle Muhtarlığı,BAHÇELİEVLER,SOĞANLI,28.855333,41.01102
+Firuzköy Mahalle Muhtarlığı,AVCILAR,FİRUZKÖY,28.71021,41.010386
+Elbasan Mahalle Muhtarlığı,ÇATALCA,ELBASAN,28.415,41.138601
+Halide Edip Adıvar Mahalle Muhtarlığı,ŞİŞLİ,HALİDE EDİP ADIVAR,28.975477,41.061735
+Cumhuriyet Mahalle Muhtarlığı,SARIYER,CUMHURİYET,29.032672,41.144827
+Mithatpaşa Mahalle Muhtarlığı,EYÜPSULTAN,MİTHATPAŞA,28.912856,41.159696
+Akşemsettin Mahalle Muhtarlığı,EYÜPSULTAN,AKŞEMSETTİN,28.922669,41.084419
+Bozhane Mahalle Muhtarlığı,BEYKOZ,BOZHANE,29.271391,41.163864
+Mehterçeşme Mahalle Muhtarlığı,ESENYURT,MEHTERÇEŞME,28.664756,41.018275
+Çamlık Mahalle Muhtarlığı,ÇEKMEKÖY,ÇAMLIK,29.194794,41.014552
+Nişantepe Mahalle Muhtarlığı,ÇEKMEKÖY,NİŞANTEPE,29.265726,41.042524
+Mecidiye Mahalle Muhtarlığı,SULTANBEYLİ,MECİDİYE,29.295819,40.959972
+İstiklal Mahalle Muhtarlığı,ÜMRANİYE,İSTİKLAL,29.100264,41.018405
+Muratpaşa Mahalle Muhtarlığı,BAYRAMPAŞA,MURATPAŞA,28.906751,41.051106
+Küçükbakkalköy Mahalle Muhtarlığı,ATAŞEHİR,KÜÇÜKBAKKALKÖY,29.114931,40.981651
+19 Mayıs Mahalle Muhtarlığı,BÜYÜKÇEKMECE,19 MAYIS,28.586333,41.025084
+Çınar Mahalle Muhtarlığı,MALTEPE,ÇINAR,29.114628,40.943506
+Türkali Mahalle Muhtarlığı,BEŞİKTAŞ,TÜRKALİ,29.002292,41.049819
+Boğazköy İstiklal Mahalle Muhtarlığı,ARNAVUTKÖY,BOĞAZKÖY İSTİKLAL,28.773206,41.180878
+Yavuz Selim Mahalle Muhtarlığı,BEYKOZ,YAVUZ SELİM,29.15722,41.08124
+Yavuz Selim Mahalle Muhtarlığı,ESENLER,YAVUZ SELİM,28.892954,41.035604
+İnönü Mahalle Muhtarlığı,SANCAKTEPE,İNÖNÜ,29.211766,41.010637
+A. Nafiz Gürman Mahalle Muhtarlığı,GÜNGÖREN,ABDURRAHMAN NAFİZ GÜRMAN,28.886972,41.0044
+Birlik Mahalle Muhtarlığı,ESENLER,BİRLİK,28.873357,41.050504
+İnönü Mahalle Muhtarlığı,ESENYURT,İNÖNÜ,28.688904,41.026086
+Battalgazi Mahalle Muhtarlığı,SULTANBEYLİ,BATTALGAZİ,29.268609,40.98175
+Çatalmeşe Mahalle Muhtarlığı,ÇEKMEKÖY,ÇATALMEŞE,29.243098,41.048657
+Çakmaklı Mahalle Muhtarlığı,BÜYÜKÇEKMECE,ÇAKMAKLI,28.623192,41.054857
+Ulus Mahalle Muhtarlığı,BEŞİKTAŞ,ULUS,29.028251,41.065453
+Akalan Mahalle Muhtarlığı,ÇATALCA,AKALAN,28.418466,41.258189
+Akşemsettin Mahalle Muhtarlığı,SULTANBEYLİ,AKŞEMSETTİN,29.298545,40.948705
+Ortaköy Mahalle Muhtarlığı,SİLİVRİ,ORTAKÖY,28.376195,41.100568
+Esenler Mahalle Muhtarlığı,PENDİK,ESENLER,29.273675,40.884094
+Eğitim Mahalle Muhtarlığı,KADIKÖY,EĞİTİM,29.048266,40.988004
+Akfırat Mahalle Muhtarlığı,TUZLA,AKFIRAT,29.416186,40.924168
+Maltepe Mahalle Muhtarlığı,ZEYTİNBURNU,MALTEPE,28.907185,41.020241
+Pınar Mahalle Muhtarlığı,SARIYER,PINAR,29.031826,41.114213
+Yahya Kemal Mahalle Muhtarlığı,KAĞITHANE,YAHYA KEMAL,28.98793,41.084666
+Zübeyde Hanım Mahalle Muhtarlığı,SULTANGAZİ,ZÜBEYDE HANIM,28.905089,41.101301
+Abdurrahmangazi Mahalle Muhtarlığı,SULTANBEYLİ,ABDURRAHMANGAZİ,29.259774,40.963694
+Fatih Mahalle Muhtarlığı,SANCAKTEPE,FATİH,29.214413,40.958604
+Mareşal Çakmak Mahalle Muhtarlığı,GÜNGÖREN,MAREŞAL ÇAKMAK,28.865245,41.014528
+Kemer Mahalle Muhtarlığı,ESENLER,KEMER,28.879517,41.050099
+Semizkumlar Mahalle Muhtarlığı,SİLİVRİ,SEMİZKUMLAR,28.147001,41.075279
+Mevlana Mahalle Muhtarlığı,SANCAKTEPE,MEVLANA,29.258266,41.008787
+Cumhuriyet Mahalle Muhtarlığı,BAHÇELİEVLER,CUMHURİYET,28.857782,41.015921
+Mehmet Akif Ersoy Mahalle Muhtarlığı,ÜSKÜDAR,MEHMET AKİF ERSOY,29.07002,41.04289
+Yenisahra Mahalle Muhtarlığı,ATAŞEHİR,YENİSAHRA,29.092995,40.988466
+Kirazlı Mahalle Muhtarlığı,BAĞCILAR,KİRAZLI,28.840769,41.03551
+İçerenköy Mahalle Muhtarlığı,ATAŞEHİR,İÇERENKÖY,29.116257,40.968982
+İshaklı Mahalle Muhtarlığı,BEYKOZ,İSHAKLI,29.302603,41.139675
+Kocataş Mahalle Muhtarlığı,SARIYER,KOCATAŞ,29.035846,41.167944
+Cemil Meriç Mahalle Muhtarlığı,ÜMRANİYE,CEMİL MERİÇ,29.140626,41.018222
+Yeni Çamlıca Mahalle Muhtarlığı,ATAŞEHİR,YENİ ÇAMLICA,29.164729,40.990469
+İstiklal Mahalle Muhtarlığı,BEYOĞLU,İSTİKLAL,28.967485,41.039409
+Akpınar Mahalle Muhtarlığı,SANCAKTEPE,AKPINAR,29.229293,40.968421
+Kültür Mahalle Muhtarlığı,BEŞİKTAŞ,KÜLTÜR,29.034458,41.072916
+Sinanpaşa Mahalle Muhtarlığı,BEŞİKTAŞ,SİNANPAŞA,29.005695,41.043136
+Mimar Sinan Mahalle Muhtarlığı,ÇEKMEKÖY,MİMAR SİNAN,29.181446,41.033112
+Yaka Mahalle Muhtarlığı,ŞİLE,YAKA,29.652646,40.992253
+Burgazada Mahalle Muhtarlığı,ADALAR,BURGAZADA,29.068678,40.879641
+Anadolu Hisarı Mahalle Muhtarlığı,BEYKOZ,ANADOLU HİSARI,29.067129,41.083168
+Habibler Mahalle Muhtarlığı,SULTANGAZİ,HABİBLER,28.839614,41.133671
+Çubuklu Mahalle Muhtarlığı,BEYKOZ,ÇUBUKLU,29.082708,41.104425
+Mimar Sinan Mahalle Muhtarlığı,BÜYÜKÇEKMECE,MİMAR SİNAN,28.562321,41.014605
+Eyüpsultan Merkez Mahalle Muhtarlığı,EYÜPSULTAN,MERKEZ,28.936227,41.047382
+19 Mayıs Mahalle Muhtarlığı,KADIKÖY,19 MAYIS,29.085136,40.977216
+Haraççı Mahalle Muhtarlığı,ARNAVUTKÖY,HARAÇÇI,28.702043,41.179153
+Saadetdere Mahalle Muhtarlığı,ESENYURT,SAADETDERE,28.69637,41.010656
+Ulus Mahalle Muhtarlığı,BÜYÜKÇEKMECE,ULUS,28.548429,41.031737
+Sülüntepe Mahalle Muhtarlığı,PENDİK,SÜLÜNTEPE,29.28041,40.915042
+Yazımanayır Mahalle Muhtarlığı,ŞİLE,YAZIMANAYIR,29.683995,41.068366
+Ulupelit Mahalle Muhtarlığı,ŞİLE,ULUPELİT,29.515347,41.086624
+Etiler Mahalle Muhtarlığı,BEŞİKTAŞ,ETİLER,29.036456,41.082647
+İmrendere Mahalle Muhtarlığı,ŞİLE,İMRENDERE,29.598493,41.141374
+Satmazlı Mahalle Muhtarlığı,ŞİLE,SATMAZLI,29.556252,41.128872
+Garipçe Mahalle Muhtarlığı,SARIYER,GARİPÇE,29.108504,41.214297
+Oklalı Mahalle Muhtarlığı,ÇATALCA,OKLALI,28.475631,41.222493
+Yaylalı Mahalle Muhtarlığı,ŞİLE,YAYLALI,29.672397,41.092934
+Beştelsiz Mahalle Muhtarlığı,ZEYTİNBURNU,BEŞTELSİZ,28.902806,41.000564
+Güllübağlar Mahalle Muhtarlığı,PENDİK,GÜLLÜ BAĞLAR,29.276335,40.893176
+Geredeli Mahalle Muhtarlığı,ŞİLE,GEREDELİ,29.866892,41.079296
+Korucu Mahalle Muhtarlığı,ŞİLE,KORUCU,29.569574,41.122156
+Göçe Mahalle Muhtarlığı,ŞİLE,GÖÇE,29.853509,41.107785
+Esenceli Mahalle Muhtarlığı,ŞİLE,ESENCELİ,29.392624,41.053472
+Küçük Sinekli Mahalle Muhtarlığı,SİLİVRİ,KÜÇÜK SİNEKLİ,28.191248,41.229868
+Danamandıra Mahalle Muhtarlığı,SİLİVRİ,DANAMANDIRA,28.24427,41.307496
+Kervansaray Mahalle Muhtarlığı,ŞİLE,KERVANSARAY,29.453038,41.072252
+Emirli Mahalle Muhtarlığı,PENDİK,EMİRLİ,29.339786,40.990396
+Akbaba Mahalle Muhtarlığı,BEYKOZ,AKBABA,29.117497,41.150673
+100. Yıl Mahalle Muhtarlığı,BAĞCILAR,100. YIL,28.854242,41.065486
+Bahçeköy Merkez Mahalle Muhtarlığı,SARIYER,BAHÇEKÖY MERKEZ,28.991478,41.181361
+Koçullu Mahalle Muhtarlığı,ÇEKMEKÖY,KOÇULLU,29.348619,41.077102
+Kurfallı Mahalle Muhtarlığı,ŞİLE,KURFALLI,29.825655,41.134226
+Fatih Mahalle Muhtarlığı,BAĞCILAR,FATİH,28.84635,41.051272
+Kuzguncuk Mahalle Muhtarlığı,ÜSKÜDAR,KUZGUNCUK,29.031262,41.033455
+Turgutreis Mahalle Muhtarlığı,ESENLER,TURGUT REİS,28.864084,41.058762
+Mimar Sinan Mahalle Muhtarlığı,SULTANBEYLİ,MİMAR SİNAN,29.26936,40.991733
+Necip Fazıl Kısakürek Mahalle Muhtarlığı,ESENYURT,NECİP FAZIL KISAKÜREK,28.64845,41.033027
+Zafer Mahalle Muhtarlığı,ESENYURT,ZAFER,28.690012,41.01496
+Yedikule Mahalle Muhtarlığı,FATİH,YEDİKULE,28.923847,40.998883
+Yıldıztabya Mahalle Muhtarlığı,GAZİOSMANPAŞA,YILDIZTABYA,28.932174,41.064998
+Yalı Mahalle Muhtarlığı,MALTEPE,YALI,29.129298,40.921059
+Balibey Mahalle Muhtarlığı,ŞİLE,BALİBEY,29.618421,41.176411
+Halkalı İstasyon Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,İSTASYON,28.776003,41.02818
+Yukarı Dudullu Mahalle Muhtarlığı,ÜMRANİYE,YUKARI DUDULLU,29.153236,41.011726
+Karagümrük Mahalle Muhtarlığı,FATİH,KARAGÜMRÜK,28.937756,41.026117
+İslambey Mahalle Muhtarlığı,EYÜPSULTAN,İSLAMBEY,28.92697,41.051897
+Hüseyinağa Mahalle Muhtarlığı,BEYOĞLU,HÜSEYİNAĞA,28.979486,41.035862
+Alibeyköy Mahalle Muhtarlığı,EYÜPSULTAN,ALİBEYKÖY,28.943979,41.07677
+Cumhuriyet Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,YENİ MAHALLE,28.777077,40.997338
+Çukur Mahalle Muhtarlığı,BEYOĞLU,ÇUKUR,28.978043,41.037152
+Çeltik Mahalle Muhtarlığı,SİLİVRİ,ÇELTİK,28.117718,41.110487
+Küçük Çamlıca Mahalle Muhtarlığı,ÜSKÜDAR,KÜÇÜKÇAMLICA,29.068914,41.012562
+İskender Paşa Mahalle Muhtarlığı,FATİH,İSKENDERPAŞA,28.946698,41.015166
+Hacımimi Mahalle Muhtarlığı,BEYOĞLU,HACIMİMİ,28.979046,41.026985
+Şehit Muhtar Mahalle Muhtarlığı,BEYOĞLU,KOCATEPE,28.982842,41.03985
+Evliya Çelebi Mahalle Muhtarlığı,BEYOĞLU,EVLİYA ÇELEBİ,28.971846,41.029936
+Kılıçali Paşa Mahalle Muhtarlağı,BEYOĞLU,KILIÇALİ PAŞA,28.982814,41.030899
+Teke Mahalle Muhtarlığı,ŞİLE,TEKE,29.66286,41.067645
+Kadıköy Mahalle Muhtarlığı,ŞİLE,KADIKÖY,29.905018,41.110393
+Halıcıoğlu Mahalle Muhtarlığı,BEYOĞLU,HALICIOĞLU,28.949673,41.050382
+Bağlarçeşme Mahalle Muhtarlığı,ESENYURT,MERKEZ,28.675709,41.034002
+Uğur Mumcu Mahalle Muhtarlığı,SULTANGAZİ,UĞUR MUMCU,28.867074,41.101309
+Reşitpaşa Mahalle Muhtarlığı,SARIYER,REŞİTPAŞA,29.047619,41.103952
+Kazım Karabekir Paşa Mahalle Muhtarlığı,SARIYER,KAZIM KARABEKİR PAŞA,29.025099,41.159657
+Sanayi Mahalle Muhtarlığı,PENDİK,ŞEYHLİ,29.296801,40.907938
+Yenimahalle Mahalle Muhtarlığı,BAĞCILAR,YENİMAHALLE,28.83779,41.041894
+Atatürk Mahalle Muhtarlığı,ÜMRANİYE,ATATÜRK,29.089622,41.027
+Nakkaş Mahalle Muhtarlığı,ÇATALCA,NAKKAŞ,28.555889,41.187568
+Acıbadem Mahalle Muhtarlığı,ÜSKÜDAR,ACIBADEM,29.049143,41.005918
+Turgut Özal Mahalle Muhtarlığı,ESENYURT,TURGUT ÖZAL,28.69387,41.006022
+Hallaçlı Mahalle Muhtarlığı,ÇATALCA,HALLAÇLI,28.099776,41.320059
+Kurtdoğmuş Mahalle Muhtarlığı,PENDİK,KURTDOĞMUŞ,29.360231,41.012131
+Kocatepe Mahalle Muhtarlığı,BEYOĞLU,KOCATEPE,28.982834,41.039861
+Marmara Mahalle Muhtarlığı,BEYLİKDÜZÜ,MARMARA,28.67189,40.981355
+Ferhatpaşa Mahalle Muhtarlığı,ÇATALCA,KALEİÇİ,28.456777,41.143088
+Anadolu Kavağı Mahalle Muhtarlığı,BEYKOZ,ANADOLU KAVAĞI,29.088742,41.174376
+Göksu Mahalle Muhtarlığı,ŞİLE,GÖKSU,29.775639,41.078669
+Sinanoba Mahalle Muhtarlığı,BÜYÜKÇEKMECE,SİNANOBA,28.540964,40.997528
+Karamandere Mahalle Muhtarlığı,ŞİLE,KARAMANDERE,29.589443,41.134739
+Kumburgaz Mahalle Muhtarlığı,BÜYÜKÇEKMECE,KUMBURGAZ,28.455548,41.030321
+Hacı Maşlı Mahalle Muhtarlığı,ARNAVUTKÖY,HACIMAŞLI,28.71256,41.155506
+Örnekköy Mahalle Muhtarlığı,BEYKOZ,ÖRNEKKÖY,29.143197,41.139553
+Kartaltepe Mahalle Muhtarlığı,BAKIRKÖY,KARTALTEPE,28.875686,40.983208
+Çanta Sancaktepe Mahalle Muhtarlığı,SİLİVRİ,ÇANTA SANCAKTEPE,28.083389,41.079836
+Emniyettepe Mahalle Mahalle Muhtarlığı,EYÜPSULTAN,EMNİYETTEPE,28.946588,41.070164
+Bıçkıdere Mahalle Muhtarlığı,ŞİLE,BIÇKIDERE,29.476016,41.069709
+Kömürlük Mahalle Muhtarlığı,ŞİLE,KÖMÜRLÜK,29.435108,41.079803
+Çengelköy Kuleli Mahalle Muhtarlığı,ÜSKÜDAR,ÇENGELKÖY,29.053037,41.051073
+Barbaros Hayrettin Paşa Mahalle Muhtarlığı,GAZİOSMANPAŞA,BARBAROS HAYRETTİN PAŞA,28.88792,41.074863
+Atalar Mahalle Muhtarlığı,KARTAL,ATALAR,29.171195,40.904616
+Kurfallı Mahalle Muhtarlığı,SİLİVRİ,KURFALLI,28.261486,41.201752
+Karlıbayır Mahalle Muhtarlığı,ARNAVUTKÖY,KARLIBAYIR,28.714988,41.181737
+İsaköy Mahalle Muhtarlığı,ŞİLE,İSAKÖY,29.824238,41.107361
+Halil Rıfat Paşa Mahalle Muhtarlığı,ŞİŞLİ,HALİL RIFAT PAŞA,28.969476,41.057054
+Cihannüma Mahalle Muhtarlığı,BEŞİKTAŞ,CİHANNÜMA,29.008393,41.044534
+Bozgoca Mahalle Muhtarlığı,ŞİLE,BOZGOCA,29.776142,41.141745
+Poyrazköy Mahalle Muhtarlığı,BEYKOZ,POYRAZKÖY,29.131919,41.206977
+Karaağaç Mahalle Muhtarlığı,BÜYÜKÇEKMECE,KARAAĞAÇ,28.590497,41.10848
+Çamçeşme Mahalle Muhtarlığı,PENDİK,ÇAMÇEŞME,29.272553,40.873351
+Ömerli Mahalle Muhtarlığı,ÇEKMEKÖY,ÖMERLİ,29.329894,41.077086
+Yeniköy Mahalle Muhtarlığı,ŞİLE,YENİKÖY,29.654217,41.121583
+Hüseyinköy Mahalle Muhtarlığı,ÇEKMEKÖY,HÜSEYİNLİ,29.292428,41.11878
+Nine Hatun Mahalle Muhtarlığı,ESENLER,NİNE HATUN,28.878169,41.033298
+Polonezköy Mahalle Muhtarlığı,BEYKOZ,POLONEZKÖY,29.211681,41.110234
+Kemankeş Karamustafapaşa Mahalle Muhtarlığı,BEYOĞLU,HACIMİMİ,28.979108,41.027016
+Kavakpınar Mahalle Muhtarlığı,PENDİK,KAVAKPINAR,29.281254,40.880838
+Örnek Mahalle Muhtarlığı,ESENYURT,ÇINAR,28.665486,41.042674
+Büyükbakkalköy Mahalle Muhtarlığı,MALTEPE,BÜYÜKBAKKALKÖY,29.198365,40.970899
+İnkılap Mahalle Muhtarlığı,ÜMRANİYE,İNKILAP,29.109965,41.036102
+Ağaçlı Mahalle Muhtarlığı,EYÜPSULTAN,AĞAÇLI,28.875522,41.26579
+İhsaniye Mahalle Muhtarlığı,EYÜPSULTAN,İHSANİYE,28.809599,41.239482
+Meşrutiyet Mahalle Muhtarlığı,ŞİLE,MEŞRUTİYET,29.562031,41.158569
+Çayırdere Mahalle Muhtarlığı,SİLİVRİ,ÇAYIRDERE,28.143975,41.280464
+Çelebi Mahalle Muhtarlığı,ŞİLE,ÇELEBİ,29.904991,41.094659
+Dereseki Mahalle Muhtarlığı,BEYKOZ,DERESEKİ,29.129895,41.151828
+Sayalar Mahalle Muhtarlığı,SİLİVRİ,SAYALAR,28.174329,41.316316
+Elmalı Mahalle Muhtarlığı,BEYKOZ,ELMALI,29.13284,41.139718
+Riva Mahalle Muhtarlığı,BEYKOZ,RİVA,29.217724,41.223267
+Karakiraz Mahalle Muhtarlığı,ŞİLE,KARAKİRAZ,29.348114,41.179673
+Hasanlı Mahalle Muhtarlığı,ŞİLE,HASANLI,29.664797,41.017866
+Fener Mahalle Muhtarlığı,SİLİVRİ,FENER,28.237936,41.150086
+Cumhuriyet Mahalle Muhtarlığı,BEYKOZ,CUMHURİYETKÖY,29.260631,41.12878
+Beyciler Mahalle Muhtarlığı,SİLİVRİ,BEYCİLER,28.113581,41.234021
+Kestanelik Mahalle Muhtarlığı,ÇATALCA,KESTANELİK,28.494928,41.234594
+İmrenli Mahalle Muhtarlığı,ŞİLE,İMRENLİ,29.738144,41.146281
+Sortullu Mahalle Muhtarlığı,ŞİLE,SORTULLU,29.735121,41.069062
+Alacalı Mahalle Muhtarlığı,ŞİLE,ALACALI,29.456297,41.183284
+İnceğiz Mahalle Muhtarlığı,ÇATALCA,İNCEĞİZ,28.403994,41.186727
+Gökmaşlı Mahalle Muhtarlığı,ŞİLE,GÖKMAŞLI,29.803315,41.096291
+Ahmetli Mahalle Muhtarlığı,ŞİLE,AHMETLİ,29.577504,41.146913
+Gümüşdere Mahalle Muhtarlığı,SARIYER,GÜMÜŞDERE,28.984321,41.237158
+Göllü Mahalle Muhtarlığı,BEYKOZ,GÖLLÜ,29.269585,41.175398
+Çengilli Mahalle Muhtarlığı,ŞİLE,ÇENGİLLİ,29.67222,41.003995
+Akpınar Mahalle Muhtarlığı,EYÜPSULTAN,AKPINAR,28.809896,41.278963
+Kaynarca Mahalle Muhtarlığı,BEYKOZ,KAYNARCA,29.158523,41.180145
+Yolçatı Mahalle Muhtarlığı,SİLİVRİ,YOLÇATI,28.128248,41.130952
+Bekirli Mahalle Muhtarlığı,SİLİVRİ,BEKİRLİ,28.300005,41.225812
+Paşamandıra Mahalle Muhtarlığı,BEYKOZ,PAŞAMANDIRA,29.251159,41.183767
+Mahmut Şevket Paşa Mahalle Muhtarlığı,BEYKOZ,MAHMUTŞEVKETPAŞA,29.188113,41.151158
+Bucaklı Mahalle Muhtarlığı,ŞİLE,BUCAKLI,29.89018,41.118209
+Büyüksinekli Mahalle Muhtarlığı,SİLİVRİ,BÜYÜK SİNEKLİ,28.210152,41.223856
+Hacıllı Mahalle Muhtarlığı,ŞİLE,HACILLI,29.769709,41.04554
+Çataklı Mahalle Muhtarlığı,ŞİLE,ÇATAKLI,29.798898,41.07505
+Kabaköz Mahalle Muhtarlığı,ŞİLE,KABAKOZ,29.688869,41.143355
+Hacı Kadın Mahalle Muhtarlığı,FATİH,MOLLA HÜSREV,28.95883,41.015976
+Sarıyer Merkez Mahalle Muhtarlığı,SARIYER,SARIYER MERKEZ,29.057299,41.166501
+Soğuksu Mahalle Muhtarlığı,BEYKOZ,İNCİRKÖY,29.11024,41.114414
+Heybeliada Mahalle Muhtarlığı,ADALAR,HEYBELİADA,29.099086,40.877262
+Batı Mahalle Muhtarlığı,PENDİK,BATI,29.230729,40.87766
+Fevzi Çakmak Mahalle Muhtarlığı,PENDİK,FEVZİ ÇAKMAK,29.267259,40.882094
+Doğu Mahalle Muhtarlığı,PENDİK,DOĞU,29.238088,40.879992
+Dumlupınar Mahalle Muhtarlığı,PENDİK,DUMLUPINAR,29.255521,40.895501
+Mescit Mahalle Muhtarlığı,TUZLA,MESCİT,29.354973,40.895069
+Yakacık Yeni Mahalle Muhtarlığı,KARTAL,YAKACIK ÇARŞI,29.225283,40.918954
+Kısıklı Mahalle Muhtarlığı,ÜSKÜDAR,KISIKLI,29.074715,41.02594
+Mimar Sinan Mahalle Muhtarlığı,ATAŞEHİR,MİMAR SİNAN,29.163229,40.985242
+Bağlarbaşı Mahalle Muhtarlığı,MALTEPE,BAĞLARBAŞI,29.134249,40.925895
+Ferhatpaşa Mahalle Muhtarlığı,ATAŞEHİR,FERHATPAŞA,29.172204,40.986769
+Ortaçeşme Mahalle Muhtarlığı,BEYKOZ,TOKATKÖY,29.088096,41.148553
+İncirköy Mahalle Muhtarlığı,BEYKOZ,İNCİRKÖY,29.10014,41.118275
+15 Temmuz Mahalle Muhtarlığı,BAĞCILAR,15 TEMMUZ,28.820513,41.038308
+Cami Mahalle Muhtarlığı,TUZLA,CAMİ,29.306842,40.816057
+Tomtom Mahalle Muhtarlığı,BEYOĞLU,BEREKETZADE,28.974646,41.025595
+Nişancı Mahalle Muhtarlığı,EYÜPSULTAN,NİŞANCI,28.935807,41.042393
+Paşa Mahalle Muhtarlığı,ŞİŞLİ,PAŞA,28.978209,41.054345
+Yayla Mahalle Muhtarlığı,ŞİŞLİ,PAŞA,28.973943,41.049513
+Merkez Mahalle Muhtarlığı,ŞİŞLİ,MERKEZ,28.984632,41.062529
+Hürriyet Mahalle Muhtarlığı,BAHÇELİEVLER,HÜRRİYET,28.842741,40.995485
+Ataköy 7.8.9.10. Kısım Mahalle Muhtarlığı,BAKIRKÖY,ATAKÖY 7-8-9-10. KISIM,28.84681,40.9881
+Cibali Mahalle Muhtarlığı,FATİH,CİBALİ,28.956265,41.023627
+Beyazıt Mahalle Muhtarlığı,FATİH,BEYAZIT,28.966364,41.009696
+Fevzi Çakmak Mahalle Muhtarlığı,BAĞCILAR,FEVZİ ÇAKMAK,28.857882,41.043073
+Yamanevler Mahalle Muhtarlığı,ÜMRANİYE,YAMANEVLER,29.100082,41.026056
+Fatih Sultan Mehmet Mahalle Muhtarlığı,ÜMRANİYE,FATİH SULTAN MEHMET,29.123765,41.025996
+Şehremini Mahalle Muhtarlığı,FATİH,ŞEHREMİNİ,28.926936,41.012461
+Kalenderhane Mahalle Muhtarlığı,FATİH,KALENDERHANE,28.958593,41.014928
+Mimar Hayrettin Mahalle Muhtarlığı,FATİH,MİMAR HAYRETTİN,28.967087,41.006966
+Alemdar Mahalle Muhtarlığı,FATİH,ALEMDAR,28.974162,41.008586
+Mesihpaşa Mahalle Muhtarlığı,FATİH,KATİP KASIM,28.953835,41.006659
+Site Mahalle Muhtarlığı,ÜMRANİYE,SİTE,29.10915,41.008508
+Derviş Ali Mahalle Muhtarlığı,FATİH,DERVİŞ ALİ,28.938568,41.028879
+Akıncılar Mahalle Muhtarlığı,GÜNGÖREN,AKINCILAR,28.869764,41.016741
+Siyavuşpaşa Mahalle Muhtarlığı,BAHÇELİEVLER,ŞİRİNEVLER,28.851823,40.999562
+Uskumruköy Mahalle Muhtarlığı,SARIYER,USKUMRUKÖY,29.022309,41.220151
+Yeni Mahalle Muhtarlığı,PENDİK,YENİ,29.22715,40.888337
+Fatih Mahalle Muhtarlığı,ARNAVUTKÖY,FATİH,28.705084,41.218548
+Topkapı Mahalle Muhtarlığı,FATİH,TOPKAPI,28.928289,41.021207
+Çiftehavuzlar Mahalle Muhtarlığı,ESENLER,ÇİFTE HAVUZLAR,28.89682,41.026594
+Kocatepe Mahalle Muhtarlığı,BAYRAMPAŞA,KOCATEPE,28.896924,41.053001
+Bülbül Mahalle Muhtarlığı,BEYOĞLU,BÜLBÜL,28.980285,41.038756
+Zafer Mahalle Muhtarlığı,BAHÇELİEVLER,ZAFER,28.835196,41.002643
+İnönü Mahalle Muhtarlığı,ŞİŞLİ,ERGENEKON,28.985056,41.046813
+Sultançiftliği Mahalle Muhtarlığı,SULTANGAZİ,SULTANÇİFTLİĞİ,28.861879,41.099586
+Çağlayan Mahalle Muhtarlığı,KAĞITHANE,ÇAĞLAYAN,28.980063,41.076038
+Altınşehir Mahalle Muhtarlığı,BAŞAKŞEHİR,GÜVERCİNTEPE,28.750184,41.073222
+Güvercintepe Mahalle Muhtarlığı,BAŞAKŞEHİR,GÜVERCİNTEPE,28.750477,41.073307
+Cumhuriyet Mahalle Muhtarlığı,BÜYÜKÇEKMECE,CUMHURİYET,28.626306,41.017848
+Balaban Mahalle Muhtarlığı,ARNAVUTKÖY,BALABAN,28.612217,41.310734
+İslambey Mahalle Muhtarlığı,ARNAVUTKÖY,İSLAMBEY,28.74652,41.190844
+Atatürk Mahalle Muhtarlığı,ARNAVUTKÖY,ATATÜRK,28.758546,41.188964
+Hicret Mahalle Muhtarlığı,ARNAVUTKÖY,HİCRET,28.75977,41.196159
+Ekinoba Mahalle Muhtarlığı,BÜYÜKÇEKMECE,EKİNOBA,28.541833,41.01074
+Muratçeşme Mahalle Muhtarlığı,BÜYÜKÇEKMECE,MURAT ÇESME,28.531132,41.014983
+Başıbüyük Mahalle Muhtarlığı,MALTEPE,BAŞIBÜYÜK,29.148392,40.958821
+Çekmeköy Merkez Mahalle Muhtarlığı,ÇEKMEKÖY,MERKEZ,29.175135,41.037389
+Alibey Mahalle Muhtarlığı,SİLİVRİ,ALİBEY,28.250165,41.072085
+Kalyoncu Kulluğu Mahalle Muhtarlığı,BEYOĞLU,KAMER HATUN,28.974768,41.035406
+Kilyos Mahalle Muhtarlığı,SARIYER,KUMKÖY (KİLYOS),29.036089,41.245767
+Cevizlik Mahalle Muhtarlığı,BAKIRKÖY,CEVİZLİK,28.876051,40.974527
+Fevzi Çakmak Mahalle Muhtarlığı,GAZİOSMANPAŞA,FEVZİ ÇAKMAK,28.904587,41.071391
+Sarıyer Yenimahalle Mahalle Muhtarlığı,SARIYER,SARIYER YENİMAHALLE,29.060039,41.171132
+Kamerhatun Mahalle Muhtarlığı,BEYOĞLU,KAMER HATUN,28.974763,41.035401
+Rüzgarlıbahçe Mahalle Muhtarlığı,BEYKOZ,RÜZGARLIBAHÇE,29.099784,41.097945
+Acarlar Mahalle Muhtarlığı,BEYKOZ,ACARLAR,29.146228,41.121714
+Mustafa Kemal Mahalle Muhtarlığı,ATAŞEHİR,MUSTAFA KEMAL,29.09462,41.003527
+Girne Mahalle Muhtarlığı,MALTEPE,GİRNE,29.141566,40.942408
+Bahçelievler Mahalle Muhtarlığı,BÜYÜKÇEKMECE,BAHÇELİEVLER,28.499405,41.010261
+Gümüşpala Mahalle Muhtarlığı,AVCILAR,GÜMÜŞPALA,28.736248,40.980902
+Başak Mahalle Muhtarlığı,BAŞAKŞEHİR,BAŞAK,28.80481,41.101329
+İmrahor Mahalle Muhtarlığı,ARNAVUTKÖY,İMRAHOR,28.745667,41.215386
+Kaleiçi Mahalle Muhtarlığı,ÇATALCA,KALEİÇİ,28.456241,41.143234
+Kartaltepe Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,KARTALTEPE,28.797184,40.999316
+Tepeüstü Mahalle Muhtarlığı,ÜMRANİYE,TEPEÜSTÜ,29.13223,41.015555
+Yenidoğan Mahalle Muhtarlığı,SANCAKTEPE,YENİDOĞAN,29.238722,41.011631
+Necip Fazıl Mahalle Muhtarlığı,ÜMRANİYE,NECİP FAZIL,29.164939,41.015473
+Saray Mahalle Muhtarlığı,ÜMRANİYE,İNKILAP,29.117071,41.031977
+Ihlamurkuyu Mahalle Muhtarlığı,ÜMRANİYE,IHLAMURKUYU,29.131785,41.021051
+Finanskent Mahalle Muhtarlığı,ÜMRANİYE,SİTE,29.109086,41.00843
+Büyükdere Mahalle Muhtarlığı,SARIYER,BÜYÜKDERE,29.039126,41.160311
+Arnavutköy Mahalle Muhtarlığı,BEŞİKTAŞ,ARNAVUTKÖY,29.043236,41.068328
+Yeniköy Mahalle Muhtarlığı,SARIYER,YENİKÖY,29.065568,41.117741
+Çiftalan Mahalle Muhtarlığı,EYÜPSULTAN,ÇİFTALAN,28.910731,41.254929
+Binbirdirek Mahalle Muhtarlığı,FATİH,BİNBİRDİREK,28.973967,41.007309
+Armağanevler Mahalle Muhtarlığı,ÜMRANİYE,ARMAĞANEVLER,29.119701,41.020151
+Aksaray Mahalle Muhtarlığı,FATİH,AKSARAY,28.948733,41.006996
+Tevfikbey Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,TEVFİKBEY,28.799687,41.007139
+Seyyid Ömer Mahalle Muhtarlığı,FATİH,SEYYİD ÖMER,28.930267,41.008715
+Güzelyurt Mahalle Muhtarlığı,ESENYURT,GÜZELYURT,28.666694,41.008709
+Fatih Mahalle Muhtarlığı,TUZLA,FATİH,29.341506,40.927672
+Bedrettin Mahalle Muhtarlığı,BEYOĞLU,BEDRETTİN,28.969963,41.029607
+Muradiye Mahalle Muhtarlığı,ŞİŞLİ,TEŞVİKİYE,29.000236,41.049514
+Tahtakale Mahalle Muhtarlığı,AVCILAR,TAHTAKALE,28.727089,41.057208
+Balıkyolu Mahalle Muhtarlığı,ESENYURT,BALIKYOLU,28.68867,41.037159
+Akevler Mahalle Muhtarlığı,ESENYURT,AKEVLER,28.675954,41.019632
+Fatih Mahalle Muhtarlığı,ESENYURT,FATİH,28.67942,41.030825
+Pınar Mahalle Muhtarlığı,ESENYURT,PINAR,28.663686,41.033195
+Aşık Veysel Mahalle Muhtarlığı,ESENYURT,AŞIK VEYSEL,28.674782,41.060705
+Esenkent Mahalle Muhtarlığı,ESENYURT,AŞIK VEYSEL,28.674648,41.060694
+Koza Mahalle Muhtarlığı,ESENYURT,KOZA,28.667541,41.059668
+İstiklal Mahalle Muhtarlığı,ESENYURT,İSTİKLAL,28.647997,41.03832
+Terkos Mahalle Muhtarlığı,ARNAVUTKÖY,DURUSU,28.676245,41.302505
+Taşoluk Mahalle Muhtarlığı,ARNAVUTKÖY,TAŞOLUK,28.719274,41.196516
+Yavuz Selim Mahalle Muhtarlığı,ARNAVUTKÖY,NENEHATUN,28.732731,41.201605
+Hacıahmet Mahalle Muhtarlığı,BEYOĞLU,HACIAHMET,28.97483,41.042912
+Cumhuriyet Mahalle Muhtarlığı,ŞİŞLİ,CUMHURİYET,28.980218,41.056223
+75. Yıl Mahalle Muhtarlığı,SULTANGAZİ,75. YIL,28.905737,41.096143
+Yakacık Çarşı Mahalle Muhtarlığı,KARTAL,YAKACIK ÇARŞI,29.226912,40.917788
+İnönü Mahalle Muhtarlığı,BAĞCILAR,İNÖNÜ,28.854599,41.03141
+Kandilli Mahalle Muhtarlığı,ÜSKÜDAR,KANDİLLİ,29.058902,41.07428
+Taya Hatun Mahalle Muhtarlığı,FATİH,BEYAZIT,28.968073,41.011732
+Hobyar Mahalle Muhtarlığı,FATİH,RÜSTEMPAŞA,28.970426,41.017084
+Ataköy 1. Kısım Mahalle Muhtarlığı,BAKIRKÖY,ATAKÖY 1. KISIM,28.867467,40.976461
+Caferağa Mahalle Muhtarlığı,KADIKÖY,CAFERAĞA,29.025851,40.983055
+Gülensu Mahalle Muhtarlığı,MALTEPE,GÜLENSU,29.161842,40.935327
+Piri Mehmet Paşa Mahalle Muhtarlığı,SİLİVRİ,FATİH,28.246871,41.072846
+Örencik Mahalle Muhtarlığı,ÇATALCA,ÖRENCİK,28.483561,41.329695
+Karacaköy Mahalle Muhtarlığı,ÇATALCA,KARACAKÖY MERKEZ,28.383006,41.402864
+Aydınlar Mahalle Muhtarlığı,ÇATALCA,AYDINLAR,28.205271,41.37517
+Yaylacık Mahalle Muhtarlığı,ÇATALCA,YAYLACIK,28.220135,41.357482
+Emin Sinan Mahalle Mahalle Muhtarlığı,FATİH,BİNBİRDİREK,28.970787,41.006861
+Başakşehir Mahalle Muhtarlığı,BAŞAKŞEHİR,BAŞAKŞEHİR,28.791808,41.106496
+Bozkurt Mahalle Muhtarlığı,ŞİŞLİ,BOZKURT,28.984037,41.051307
+Osmanağa Mahalle Muhtarlığı,KADIKÖY,OSMANAĞA,29.033961,40.98498
+Beykoz Merkez Mahalle Muhtarlığı,BEYKOZ,MERKEZ,29.094272,41.134177
+Ferah Mahalle Muhtarlığı,ÜSKÜDAR,FERAH,29.073432,41.033297
+Çamlık Mahalle Muhtarlığı,ÜMRANİYE,ÇAMLIK,29.125949,41.007905
+Mevlana Mahalle Muhtarlığı,ESENYURT,MEVLANA,28.653017,41.011515
+Mustafa Kemal Paşa Mahalle Muhtarlığı,ARNAVUTKÖY,MUSTAFA KEMAL PAŞA,28.731861,41.187138
+Rüstempaşa Mahalle Muhtarlığı,FATİH,RÜSTEMPAŞA,28.970391,41.01705
+Ayvansaray Mahalle Muhtarlığı,FATİH,AYVANSARAY,28.937785,41.031814
+Atikali Mahalle Muhtarlığı,FATİH,ATİKALİ,28.942825,41.024392
+Orhanlı Mahalle Muhtarlığı,TUZLA,ORHANLI,29.357353,40.89607
+Türk Oba Mahalle Muhtarlığı,BÜYÜKÇEKMECE,TÜRKOBA,28.522414,41.033512
+Zuhuratbaba Mahalle Muhtarlığı,BAKIRKÖY,ZUHURATBABA,28.870441,40.987395
+Talatpaşa Mahalle Muhtarlığı,ESENYURT,AKEVLER,28.67458,41.021076
+Yıldırım Mahalle Muhtarlığı,BAYRAMPAŞA,YILDIRIM,28.892111,41.063893
+Gümüşpınar Mahalle Muhtarlığı,KARTAL,GÜMÜŞPINAR,29.205778,40.91839
+Güzeltepe Mahalle Muhtarlığı,EYÜPSULTAN,GÜZELTEPE,28.950284,41.076257
+Fatih Mahalle Muhtarlığı,BÜYÜKÇEKMECE,FATİH,28.588989,41.021356
+Vişnezade Mahalle Muhtarlığı,BEŞİKTAŞ,VİŞNEZADE,29.000882,41.044241
+Karlıktepe Mahalle Muhtarlığı,KARTAL,KARLIKTEPE,29.188064,40.891508
+Çiğdem Mahalle Muhtarlığı,BEYKOZ,PAŞABAHÇE,29.095653,41.115351
+Rumeli Kavağı Mahalle Muhtarlığı,SARIYER,RUMELİ KAVAĞI,29.073434,41.181476
+Fenerbahçe Mahalle Muhtarlığı,KADIKÖY,FENERBAHÇE,29.04304,40.974977
+Postane Mahalle Muhtarlığı,TUZLA,POSTANE,29.303842,40.817491
+Kızılcaköy Mahalle Muhtarlığı,ŞİLE,KIZILCA,29.539576,41.154794
+Barış Mahalle Muhtarlığı,BEYLİKDÜZÜ,BARIŞ,28.654995,41.004653
+Yenişehir Mahalle Muhtarlığı,ATAŞEHİR,YENİŞEHİR,29.14464,40.994084
+Gayrettepe Mahalle Muhtarlığı,BEŞİKTAŞ,GAYRETTEPE,29.006499,41.063609
+Güzeltepe Mahalle Muhtarlığı,ÜSKÜDAR,MEHMET AKİF ERSOY,29.070409,41.045734
+Uğurmumcu Mahalle Muhtarlığı,KARTAL,UĞUR MUMCU,29.212991,40.931761
+Odayeri Mahalle Muhtarlığı,EYÜPSULTAN,ODAYERİ,28.853676,41.236436
+Arnavutköy Merkez Mahalle Muhtarlığı,ARNAVUTKÖY,ARNAVUTKÖY MERKEZ,28.740018,41.183755
+Abdurrahmangazi Mahalle Muhtarlığı,SANCAKTEPE,ABDURRAHMANGAZİ,29.229384,40.98827
+Altayçeşme Mahalle Muhtarlığı,MALTEPE,ALTAYÇEŞME,29.129919,40.931352
+Malkoçoğlu Mahalle Muhtarlığı,SULTANGAZİ,MALKOÇOĞLU,28.847862,41.114721
+Kuruçeşme Mahalle Muhtarlığı,BEŞİKTAŞ,KURUÇEŞME,29.0354,41.060817
+Kazım Karabekir Mahalle Muhtarlığı,BAĞCILAR,BARBAROS,28.840003,41.028448
+Sahilköy Mahalle Muhtarlığı,ŞİLE,SAHİLKÖY,29.412563,41.202418
+Kuştepe Mahalle Muhtarlığı,ŞİŞLİ,KUŞTEPE,28.990637,41.070204
+Pınartepe Mahalle Muhtarlığı,BÜYÜKÇEKMECE,PINARTEPE,28.608152,40.996222
+Karaburun Mahalle Muhtarlığı,ARNAVUTKÖY,KARABURUN,28.683327,41.346534
+Sazlıbosna Mahalle Muhtarlığı,ARNAVUTKÖY,SAZLIBOSNA,28.674865,41.155529
+Ömerli Mahalle Muhtarlığı,ARNAVUTKÖY,ÖMERLİ,28.637798,41.11575
+Yeniköy Mahalle Muhtarlığı,ARNAVUTKÖY,YENİKÖY,28.722781,41.316809
+Yenimahalle Mahalle Muhtarlığı,BAKIRKÖY,YENİMAHALLE,28.878462,40.979604
+Çırçır Mahalle Muhtarlığı,EYÜPSULTAN,ÇIRÇIR,28.935578,41.079842
+Merkez Mahalle Muhtarlığı,GAZİOSMANPAŞA,MERKEZ,28.916552,41.057492
+Talatpaşa Mahalle Muhtarlığı,KAĞITHANE,TALATPAŞA,28.964493,41.061281
+Hoca Gıyasettin Mahalle Muhtarlığı,FATİH,HACI KADIN,28.960097,41.019366
+Rami Yeni Mahalle Muhtarlığı,EYÜPSULTAN,RAMİ YENİ,28.916712,41.051811
+Piyalepaşa Mahalle Muhtarlığı,BEYOĞLU,PİYALEPAŞA,28.96028,41.04949
+Aziz Mahmut Hüdayi Mahalle Muhtarlığı,ÜSKÜDAR,AZİZ MAHMUT HÜDAYİ,29.011188,41.020785
+Karlıtepe Mahalle Muhtarlığı,GAZİOSMANPAŞA,KARLITEPE,28.927233,41.057775
+Rasimpaşa Mahalle Muhtarlığı,KADIKÖY,RASİMPAŞA,29.031926,40.995431
+Yunus Emre Mahalle Muhtarlığı,ARNAVUTKÖY,YUNUS EMRE,28.760863,41.18514
+Bolluca Mahalle Muhtarlığı,ARNAVUTKÖY,BOLLUCA,28.765745,41.198995
+Bahşayiş Mahalle Muhtarlığı,ÇATALCA,BAHŞAYİŞ,28.541533,41.111675
+Muratbey Mahalle Muhtarlığı,ÇATALCA,MURATBEY MERKEZ,28.492842,41.096486
+Gökçeali Mahalle Muhtarlığı,ÇATALCA,GÖKÇEALİ,28.445571,41.201135
+Kadıköy Mahalle Muhtarlığı,SİLİVRİ,KADIKÖY,28.364314,41.135927
+Anadolu Mahalle Muhtarlığı,ARNAVUTKÖY,ANADOLU,28.746992,41.186611
+Kavaklı Cumhuriyet Mahalle Muhtarlığı,SİLİVRİ,PİRİ MEHMET PAŞA,28.243128,41.074506
+Mehmet Akif Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,MEHMET AKİF,28.804389,41.057268
+Gürpınar Mahalle Muhtarlığı,BEYLİKDÜZÜ,GÜRPINAR,28.605839,40.989457
+Durusu Mahalle Muhtarlığı,ARNAVUTKÖY,DURUSU,28.677436,41.302828
+Kızılcaali Mahalle Muhtarlığı,ÇATALCA,KIZILCAALİ,28.560162,41.236044
+Örcünlü Mahalle Muhtarlığı,ÇATALCA,ÖRCÜNLÜ,28.524087,41.223469
+50. Yıl Mahalle Muhtarlığı,SULTANGAZİ,50. YIL,28.871505,41.09079
+Dağyenice Mahalle Muhtarlığı,ÇATALCA,DAĞYENİCE,28.483341,41.271429
+Sultaniye Mahalle Muhtarlığı,ESENYURT,SULTANİYE,28.684042,41.036574
+Cerrahpaşa Mahalle Muhtarlığı,FATİH,CERRAHPAŞA,28.940048,41.006623
+Kemalpaşa Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,KEMALPAŞA,28.794421,41.000942
+Sultan Selim Mahalle Muhtarlığı,KAĞITHANE,SULTAN SELİM,28.999328,41.089142
+Fevzi Çakmak Mahalle Muhtarlığı,ESENLER,FEVZİ ÇAKMAK,28.880908,41.043179
+Oruçoğlu Mahalle Muhtarlığı,ŞİLE,ORUÇOĞLU,29.490634,41.06336
+Emniyet Evleri Mahalle Muhtarlığı,KAĞITHANE,EMNİYET EVLERİ,29.00535,41.085832
+Fındıklı Mahalle Muhtarlığı,MALTEPE,FINDIKLI,29.132459,40.969993
+Kurna Mahalle Muhtarlığı,ŞİLE,KURNA,29.364486,41.194224
+Küplüce Mahalle Muhtarlığı,ÜSKÜDAR,KİRAZLITEPE,29.053794,41.039008
+Şahkulu Mahalle Muhtarlığı,BEYOĞLU,BEREKETZADE,28.974654,41.025604
+Oyayenice Mahalle Muhtarlığı,ÇATALCA,OVAYENİCE,28.419065,41.100186
+Müeyyetzade Mahalle Muhtarlığı,BEYOĞLU,BEREKETZADE,28.974641,41.025589
+Şifa Mahalle Muhtarlığı,TUZLA,ŞİFA,29.357321,40.827019
+Çeliktepe Mahalle Muhtarlığı,KAĞITHANE,ÇELİKTEPE,29.002321,41.08338
+Güneşli Mahalle Muhtarlığı,BAĞCILAR,GÜNEŞLİ,28.83173,41.037774
+Güneştepe Mahalle Muhtarlığı,GÜNGÖREN,GÜNEŞTEPE,28.864734,41.02539
+Fatih Mahalle Muhtarlığı,ESENLER,FATİH,28.866782,41.042196
+Çobançeşme Mahalle Muhtarlığı,BAHÇELİEVLER,ÇOBANÇEŞME,28.83026,41.003311
+Osmaniye Mahalle Muhtarlığı,BAKIRKÖY,OSMANİYE,28.883419,40.994649
+Emirgan Mahalle Muhtarlığı,SARIYER,EMİRGAN,29.056316,41.104924
+Cihangir Mahalle Muhtarlığı,BEYOĞLU,CİHANGİR,28.984147,41.032837
+Yeni Mahalle Mahalle Muhtarlığı,GAZİOSMANPAŞA,YENİ MAHALLE,28.901782,41.074089
+Tahtakale Mahalle Muhtarlığı,FATİH,TAHTAKALE,28.968209,41.017141
+Sururi Mahalle Muhtarlığı,FATİH,SURURİ,28.972023,41.011676
+Göztepe Mahalle Muhtarlığı,BAĞCILAR,GÖZTEPE,28.834695,41.057216
+Balat Mahalle Muhtarlığı,FATİH,BALAT,28.950121,41.02691
+Muratreis Mahalle Muhtarlığı,ÜSKÜDAR,MURATREİS,29.030681,41.023503
+Yenişehir Mahalle Muhtarlığı,ÜMRANİYE,FİNANSKENT,29.100173,41.006325
+Mehmet Akif Mahalle Muhtarlığı,ÜMRANİYE,MEHMET AKİF,29.140749,41.006468
+Meclis Mahalle Muhtarlığı,SANCAKTEPE,MECLİS,29.197041,41.012775
+Rumeli Feneri Mahalle Muhtarlığı,SARIYER,RUMELİFENERİ,29.112139,41.233869
+Ferahevler Mahalle Muhtarlığı,SARIYER,FERAHEVLER,29.041685,41.131931
+Parseller Mahalle Muhtarlığı,ÜMRANİYE,PARSELLER,29.158018,41.029622
+Yazlıkköy Mahalle Muhtarlığı,ÇATALCA,YAZLIK,28.517533,41.293714
+Kalfaköy Mahalle Muhtarlığı,ÇATALCA,KALFA,28.440321,41.289188
+Celepköy Mahalle Muhtarlığı,ÇATALCA,CELEPKÖY,28.49991,41.364486
+Hisarbeyli Mahalle Muhtarlığı,ÇATALCA,HİSARBEYLİ,28.474289,41.368748
+Başakköy Mahalle Muhtarlığı,ÇATALCA,BAŞAK,28.445735,41.331991
+İhsaniye Mahalle Muhtarlığı,ÇATALCA,İHSANİYE,28.358996,41.254521
+Hocapaşa Mahalle Muhtarlığı,FATİH,HOCAPAŞA,28.975574,41.013836
+Aşağı Dudullu Mahalle Muhtarlığı,ÜMRANİYE,AŞAĞI DUDULLU,29.163445,41.017669
+Derbent Çamlıtepe Mahalle Muhtarlığı,SARIYER,ÇAMLITEPE,29.02903,41.130056
+Gümüşpınar Mahalle Muhtarlığı,ÇATALCA,GÜMÜŞPINAR,28.285274,41.313409
+Çiftlikköy Mahalle Muhtarlığı,ÇATALCA,ÇİFTLİKKÖY,28.406383,41.340317
+Ormanlı Mahalle Muhtarlığı,ÇATALCA,ORMANLI,28.453618,41.392277
+Belgrat Mahalle Muhtarlığı,ÇATALCA,BELGRAT,28.383955,41.378018
+Karamandere Mahalle Muhtarlığı,ÇATALCA,KARAMANDERE,28.305676,41.376065
+Yahya Kahya Mahalle Muhtarlığı,BEYOĞLU,YAHYA KAHYA,28.970388,41.032842
+Hürriyet Mahalle Muhtarlığı,KAĞITHANE,HÜRRİYET,28.984994,41.071985
+Telsizler Mahalle Muhtarlığı,KAĞITHANE,TELSİZLER,28.997082,41.078587
+Bereketzade Mahalle Muhtarlığı,BEYOĞLU,BEREKETZADE,28.974662,41.025613
+Bağlarbaşı Mahalle Muhtarlığı,GAZİOSMANPAŞA,BAĞLARBAŞI,28.915595,41.06515
+Basınköy Mahalle Muhtarlığı,BAKIRKÖY,BASINKÖY,28.779587,40.984271
+Çakmak Mahalle Muhtarlığı,ÜMRANİYE,ÇAKMAK,29.127887,41.015571
+Ataköy 2.5.6. Kısım Mahalle Muhtarlığı,BAKIRKÖY,ATAKÖY 2-5-6. KISIM,28.858087,40.979567
+Ataköy 3.4.11. Kısım Mahalle Muhtarlığı,BAKIRKÖY,ATAKÖY 3-4-11. KISIM,28.85936,40.98237
+Ali Kuşçu Mahalle Muhtarlığı,FATİH,ALİ KUŞÇU,28.947841,41.020767
+Sancaktepe Mahalle Muhtarlığı,BAĞCILAR,SANCAKTEPE,28.855817,41.039477
+Zeyrek Mahalle Muhtarlığı,FATİH,ZEYREK,28.954589,41.018955
+Fulya Mahalle Muhtarlığı,ŞİŞLİ,FULYA,28.996093,41.065572
+Halkalı Merkez Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,HALKALI MERKEZ,28.791237,41.032607
+Sofular Mahalle Muhtarlığı,ŞİLE,SOFULAR,29.491346,41.172684
+Büyükşehir Mahalle Muhtarlığı,BEYLİKDÜZÜ,BÜYÜKŞEHİR,28.644863,41.006711
+Sütlüce Mahalle Muhtarlığı,BEYOĞLU,SÜTLÜCE,28.946708,41.051919
+Muhsine Hatun Mahalle Muhtarlığı,FATİH,MUHSİNE HATUN,28.963553,41.004342
+Kocamustafa Paşa Mahalle Muhtarlığı,FATİH,SÜMBÜL EFENDİ,28.929957,41.003339
+Şehitler Mahalle Muhtarlığı,ESENYURT,ŞEHİTLER,28.65457,41.033918
+Çınar Mahalle Muhtarlığı,ESENYURT,ÇINAR,28.66573,41.04189
+İncirtepe Mahalle Muhtarlığı,ESENYURT,İNCİRTEPE,28.690302,41.020639
+Yunus Emre Mahalle Muhtarlığı,ESENYURT,YUNUS EMRE,28.696167,41.026345
+Süleymaniye Mahalle Muhtarlığı,ESENYURT,SÜLEYMANİYE,28.681014,41.043206
+Ardıçlı Mahalle Muhtarlığı,ESENYURT,ARDIÇLI,28.677734,41.045404
+Battalgazi Mahalle Muhtarlığı,ESENYURT,BATTALGAZİ,28.657352,41.039966
+Hürriyet Mahalle Muhtarlığı,ESENYURT,HÜRRİYET,28.645512,41.034266
+Gökevler Mahalle Muhtarlığı,ESENYURT,GÖKEVLER,28.633982,41.025624
+Boyalık Mahalle Muhtarlığı,ARNAVUTKÖY,BOYALIK,28.627584,41.262247
+Baklalı Mahalle Muhtarlığı,ARNAVUTKÖY,BAKLALI,28.653687,41.258374
+Tayakadın Mahalle Muhtarlığı,ARNAVUTKÖY,TAYAKADIN,28.690896,41.270247
+Dursunköy Mahalle Muhtarlığı,ARNAVUTKÖY,DURSUNKÖY,28.636553,41.20406
+Mehmet Akif Ersoy Mahalle Muhtarlığı,ARNAVUTKÖY,MEHMET AKİF ERSOY,28.715542,41.208308
+Ziya Gökalp Mahalle Muhtarlığı,BAŞAKŞEHİR,ZİYA GÖKALP,28.786923,41.076973
+Cevatpaşa Mahalle Muhtarlığı,BAYRAMPAŞA,CEVATPAŞA,28.885264,41.071641
+Yeşilkent Mahalle Muhtarlığı,ESENYURT,YEŞİLKENT,28.659654,41.023795
+Nenehatun Mahalle Muhtarlığı,ARNAVUTKÖY,NENEHATUN,28.726328,41.198312
+Meşrutiyet Mahalle Muhtarlığı,ŞİŞLİ,TEŞVİKİYE,28.993125,41.051975
+Gazi Mahalle Muhtarlığı,SULTANGAZİ,GAZİ,28.897225,41.105193
+Turgut Reis Mahalle Muhtarlığı,SULTANBEYLİ,TURGUT REİS,29.280478,40.966032
+Abbasağa Mahalle Muhtarlığı,BEŞİKTAŞ,CİHANNÜMA,29.006217,41.047594
+Selahaddin Eyyubi Mahalle Muhtarlığı,ESENYURT,SELAHADDİN EYYUBİ,28.661751,41.046628
+Osmangazi Mahalle Muhtarlığı,ESENYURT,OSMANGAZİ,28.647242,41.041059
+Fikirtepe Mahalle Muhtarlığı,KADIKÖY,FİKİRTEPE,29.049497,40.993911
+Şirinevler Mahalle Muhtarlığı,BAHÇELİEVLER,ŞİRİNEVLER,28.84633,40.994293
+Bahçeköy Kemer Mahalle Muhtarlığı,SARIYER,BAHÇEKÖY KEMER,28.991077,41.170908
+Göztepe Mahalle Muhtarlığı,KADIKÖY,GÖZTEPE,29.064434,40.979187
+Orhantepe Mahalle Muhtarlığı,KARTAL,ORHANTEPE,29.161216,40.905941
+Kemalpaşa Mahalle Muhtarlığı,FATİH,KEMALPAŞA,28.954301,41.012138
+Bulgurlu Mahalle Mahalle Muhtarlığı,ÜSKÜDAR,BULGURLU,29.076989,41.016693
+Adnan Kahveci Mahalle Muhtarlığı,BEYLİKDÜZÜ,ADNAN KAHVECİ,28.630873,41.006531
+Yeşilpınar Mahallesi Muhtarlığı,EYÜPSULTAN,YEŞİLPINAR,28.919388,41.079802
+Orta Mahalle Muhtarlığı,PENDİK,ORTA,29.243144,40.889113
+5. Levent Mahalle Muhtarlığı,EYÜPSULTAN,GÜZELTEPE,28.950164,41.076245
+Karadolap Mahalle Muhtarlığı,EYÜPSULTAN,KARADOLAP,28.933463,41.077507
+Namık Kemal Mahalle Muhtarlığı,ESENLER,ÇİFTE HAVUZLAR,28.898065,41.027665
+Gümüşsuyu Mahalle Muhtarlığı,BEYKOZ,GÜMÜŞSUYU,29.100984,41.126835
+Kirazlıtepe Mahalle Muhtarlığı,ÜSKÜDAR,KİRAZLITEPE,29.062844,41.0371
+Dikilitaş Mahalle Muhtarlığı,BEŞİKTAŞ,DİKİLİTAŞ,29.003349,41.054919
+Yenibosna Merkez Mahalle Muhtarlığı,BAHÇELİEVLER,YENİBOSNA MERKEZ,28.818487,41.013459
+Fatih Mahalle Muhtarlığı,BEYKOZ,FATİH,29.12584,41.090839
+Küçükçekmece Fatih Mahallesi Muhtarlığı,KÜÇÜKÇEKMECE,FATİH,28.76724,40.994418
+Kavaklı Mahalle Muhtarlığı,SİLİVRİ,KAVAKLI İSTİKLAL,28.332308,41.092388
+Huzur Mahalle Muhtarlığı,SARIYER,HUZUR,28.997597,41.104461
+Rami Cuma Mahalle Muhtarlığı,EYÜPSULTAN,RAMİ CUMA,28.919744,41.048394
+Sümbül Efendi Mahalle Muhtarlığı,FATİH,SÜMBÜL EFENDİ,28.929883,41.003435
+Salacak Mahalle Muhtarlığı,ÜSKÜDAR,SALACAK,29.013806,41.017629
+Yeşilyurt Mahalle Muhtarlığı,BAKIRKÖY,YEŞİLYURT,28.837084,40.96498
+Küçük Piyale Mahalle Muhtarlığı,BEYOĞLU,KÜÇÜK PİYALE,28.96752,41.038289
+Hacı Kasım Mahalle Muhtarlığı,ŞİLE,BALİBEY,29.61409,41.176979
+Pirinççi Mahalle Muhtarlığı,EYÜPSULTAN,PİRİNÇÇİ,28.832899,41.133966
+Kısırkaya Mahalle Muhtarlığı,SARIYER,KISIRKAYA,28.977576,41.251715
+Katip Mustafa Çelebi Mahalle Muhtarlığı,BEYOĞLU,KATİPMUSTAFA ÇELEBİ,28.982215,41.034151
+Ismetpaşa Mahalle Muhtarlığı,SULTANGAZİ,İSMETPAŞA,28.858003,41.109601
+Esenler 15 Temmuz Mahallesi Muhtarlığı,ESENLER,15 TEMMUZ,28.875398,41.07957
+Düğmeciler Mahalle Muhtarlığı,EYÜPSULTAN,İSLAMBEY,28.927918,41.047496
+Hamidiye Mahalle Muhtarlığı,SULTANBEYLİ,HAMİDİYE,29.285372,40.956148
+Görele Mahalle Muhtarlığı,BEYKOZ,GÖRELE,29.14626,41.116553
+Alibahadır Mahalle Muhtarlığı,BEYKOZ,ALİBAHADIR,29.202676,41.179539
+Kılıçlı Mahalle Muhtarlığı,BEYKOZ,KILIÇLI,29.299524,41.153012
+Şamlar Mahalle Muhtarlığı,BAŞAKŞEHİR,ŞAMLAR,28.75351,41.125069
+Deliklikaya Mahalle Muhtarlığı,ARNAVUTKÖY,DELİKLİKAYA,28.654064,41.111092
+Paşaköy Mahalle Muhtarlığı,SANCAKTEPE,PAŞAKÖY,29.278715,41.018296
+Osmanköy Mahalle Muhtarlığı,ŞİLE,OSMANKÖY,29.730719,41.081942
+Kalemköy Mahalle Muhtarlığı,ŞİLE,KALEM,29.844497,41.088605
+Emek Mahalle Muhtarlığı,SANCAKTEPE,EMEK,29.199155,41.003564
+Aydınlar Mahalle Muhtarlığı,ÇEKMEKÖY,AYDINLAR,29.225462,41.017196
+Defterdar Mahalle Muhtarlığı,EYÜPSULTAN,DEFTERDAR,28.934967,41.037902
+Avcıkoru Mahalle Muhtarlığı,ŞİLE,AVCIKORU,29.414456,41.119353
+Başakşehir 2. Kısım Mahalle Muhtarlığı,BAŞAKŞEHİR,BAHÇEŞEHİR 2. KISIM,28.684872,41.062736
+Mustafa Kemal Paşa Mahalle Muhtarlığı,AVCILAR,MUSTAFA KEMALPAŞA,28.706895,41.003445
+Suadiye Mahalle Muhtarlığı,KADIKÖY,SUADİYE,29.085614,40.95999
+Barbaros Mahalle Muhtarlığı,BAĞCILAR,BARBAROS,28.839717,41.028382
+Kaptanpaşa Mahalle Muhtarlığı,ŞİŞLİ,KAPTANPAŞA,28.97092,41.064452
+Mavigöl Mahalle Muhtarlığı,ARNAVUTKÖY,MAVİGÖL,28.766002,41.201868
+Bebek Mahalle Muhtarlığı,BEŞİKTAŞ,BEBEK,29.042753,41.077147
+Gökalp Mahalle Muhtarlığı,ZEYTİNBURNU,GÖKALP,28.907849,40.992189
+Şemsipaşa Mahalle Muhtarlığı,GAZİOSMANPAŞA,ŞEMSİPAŞA,28.903671,41.064923
+Gültepe Mahalle Muhtarlığı,KÜÇÜKÇEKMECE,GÜLTEPE,28.791488,40.995606
+Molla Fenari Mahalle Muhtarlığı,FATİH,BİNBİRDİREK,28.972375,41.006672
+Cankurtaran Mahalle Muhtarlığı,FATİH,CANKURTARAN,28.982052,41.005137
+Hürriyet Mahalle Muhtarlığı,KARTAL,HÜRRİYET,29.228527,40.90189
+Saraç İshak Mahalle Muhtarlığı,FATİH,SARAÇ İSHAK,28.964051,41.007336
+Sarıdemir Mahalle Muhtarlığı,FATİH,DEMİRTAŞ,28.964558,41.019027
+Yeni Mahalle Mahalle Muhtarlığı,BEYKOZ,YENİ MAHALLE,29.078812,41.070605
+Balabanağa Mahalle Muhtarlığı,FATİH,KEMALPAŞA,28.953751,41.010879
+Öğümce Mahalle Muhtarlığı,BEYKOZ,ÖĞÜMCE,29.267164,41.165387
+Maden Mahalle Muhtarlığı,ADALAR,NİZAM,29.128535,40.873455
+Nizam Mahalle Muhtarlığı,ADALAR,NİZAM,29.1285,40.873459
+Avcılar Merkez Mahalle Muhtarlığı,AVCILAR,MERKEZ,28.721249,40.980468
+Kazım Karabekir Mahalle Muhtarlığı,ÜMRANİYE,KAZIM KARABEKİR,29.10423,41.043495
+Haznedar Mahalle Muhtarlığı,GÜNGÖREN,HAZNEDAR,28.872159,41.008808
+Güven Mahalle Muhtarlığı,GÜNGÖREN,HAZNEDAR,28.872158,41.00882
+Ortabayır Mahalle Muhtarlığı,KAĞITHANE,ORTABAYIR,29.003404,41.077354
+Sakarya Mahalle Muhtarlığı,EYÜPSULTAN,SAKARYA,28.941067,41.065116
+Cebeci Mahalle Muhtarlığı,SULTANGAZİ,CEBECİ,28.86577,41.108214
+Hadımköy Mahalle Muhtarlığı,ARNAVUTKÖY,HADIMKÖY,28.621503,41.15604
+Hastane Mahalle Muhtarlığı,ARNAVUTKÖY,HADIMKÖY,28.621479,41.156162
+Mahmut Şevket Paşa Mahalle Muhtarlığı,ŞİŞLİ,MAHMUT ŞEVKET PAŞA,28.964711,41.051904
+Yeni Mahalle Muhtarlığı,SİLİVRİ,PİRİ MEHMET PAŞA,28.244558,41.074444
+Değirmenköy Fevzipaşa Mahalle Muhtarlığı,SİLİVRİ,DEĞİRMENKÖY FEVZİPAŞA,28.009534,41.098639
+Fatih Mahalle Muhtarlığı,ÇATALCA,FATİH,28.186186,41.413389
+Atatürk Mahalle Muhtarlığı,ÇATALCA,FATİH,28.186183,41.413465
+Çanakça Mahalle Muhtarlığı,ÇATALCA,ÇANAKÇA,28.493864,41.245426
+Halaskargazi Mahalle Muhtarlığı,ŞİŞLİ,MEŞRUTİYET,28.987503,41.054895
+Mimar Sinan Mahalle Muhtarlığı,ÜSKÜDAR,MİMAR SİNAN,29.018261,41.023511
+Erenler Mahalle Muhtarlığı,ŞİLE,ERENLER,29.567233,41.118613
+Dereağzı Mahallesi Muhtarlığı,BEYLİKDÜZÜ,DEREAĞZI,28.615297,40.990197
+Ahmet Yesevi Mahallesi Muhtarlığı,PENDİK,AHMET YESEVİ,29.306827,40.864871
+Atatürk Mahallesi Muhtarlığı,ARNAVUTKÖY,ATATÜRK,28.761095,41.188734
+Mareşal Fevzi Çakmak Mahallesi Muhtarlığı,ARNAVUTKÖY,MAREŞAL FEVZİ ÇAKMAK,28.726092,41.199455
+Kayabaşı Mahallesi Muhtarlığı,BAŞAKŞEHİR,KAYABAŞI,28.763805,41.104346
+Mercan Mahalle Muhtarlığı,FATİH,MERCAN,28.966793,41.01373
+Bahçelievler Mahallesi Muhtarlığı,ÜSKÜDAR,KÜÇÜKSU,29.072553,41.057929
+Haraççı Mahallesi Muhtarlığı,ARNAVUTKÖY,HARAÇÇI,28.702005,41.179311
+Adnan Menderes Mahallesi Muhtarlığı,ARNAVUTKÖY,ADNAN MENDERES,28.704751,41.208837
+Fetihtepe Mahalle Muhtarlığı,BEYOĞLU,FETİHTEPE,28.956956,41.046786
+Kulaksız Muhtarlığı,BEYOĞLU,KULAKSIZ,28.96212,41.037562
+Atatürk Mahalle Muhtarlığı,ESENYURT,ATATÜRK,28.630992,41.038381
+Barbaros Hayrettin Paşa Mahalle Muhtarlığı,ESENYURT,BARBAROS HAYRETTİN PAŞA,28.643022,41.020457
+Üçevler Mahalle Muhtarlığı,ESENYURT,ÜÇEVLER,28.677344,41.026756
+Akçaburgaz Mahalle Muhtarlığı,ESENYURT,AKÇABURGAZ,28.632026,41.076944
+Cumhuriyet Mahalle Muhtarlığı,ESENYURT,CUMHURİYET,28.647801,41.0171
+Çamlıbahçe Muhtarlığı,BEYKOZ,ÇAMLIBAHÇE,29.085264,41.145756
+Kavaklı Mahalle Muhtarlığı,BEYLİKDÜZÜ,KAVAKLI,28.64177,40.983495
+Rumeli Hisarı Muhtarlığı,BEŞİKTAŞ,BEBEK,29.046202,41.085197
+Kocasinan Merkez Mahalle Muhtarlığı,BAHÇELİEVLER,KOCASİNAN MERKEZ,28.842299,41.018578
+Tantavi Mahallesi Muhtarlığı,ÜMRANİYE,TANTAVİ,29.085845,41.029134
+Duatepe Muhtarlığı,ŞİŞLİ,DUATEPE,28.980303,41.052687
+Uğur Mumcu Mahallesi Muhtarlığı,SULTANGAZİ,UĞUR MUMCU,28.867448,41.099266
+Yalıköy Mahallesi Muhtarlığı,BEYKOZ,YALIKÖY,29.085838,41.137473
+Ulupelit Mahallesi Muhtarlığı,,,29.515729,41.086807
+Esatpaşa Mahallesi Muhtarlığı,,,29.08542,41.001136
+Adem Yavuz Mahallesi Muhtarlığı,,,29.156344,41.019865
+Yunus Emre Mahallesi Muhtarlığı,SULTANGAZİ,YUNUS EMRE,28.890557,41.097793
+Eğitim Mahallesi Muhtarlığı,KADIKÖY,EĞİTİM,29.049655,40.987063
+Mehmet Akif Ersoy Mahalle Muhtarlığı,SULTANBEYLİ,MEHMET AKİF,29.264441,40.9615
+Yağcılar Mahallesi Muhtarlığı,ŞİLE,GEREDELİ,29.897547,41.074534
+Dumlupınar Mahallesi Muhtarlığı,KADIKÖY,EĞİTİM,29.057382,40.987712
+Fatih Mahallesi Muhtarlığı,ARNAVUTKÖY,FATİH,28.703245,41.224662
+Dumlupınar Mahallesi Muhtarlığı,KADIKÖY,EĞİTİM,29.057354,40.987675
+Topçular Mahallesi Muhtarlığı,EYÜPSULTAN,TOPÇULAR,28.924403,41.041229
+Kaynarca Mahallesi Muhtarlığı,PENDİK,KAYNARCA,29.257905,40.872965

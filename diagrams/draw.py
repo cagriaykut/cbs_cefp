@@ -338,7 +338,7 @@ def state_machine():
     c.path([(212, 170), (212, 640)], head="solid")
     c.lines(222, 420, ["[no drone", "can go]"], anchor="start")
     c.path([(600, 180), (600, 560), (290, 560), (290, 640)], head="solid")
-    c.lines(590, 330, ["cancelled, or", "[weather too bad,", "or notice refused]"], anchor="end")
+    c.lines(590, 330, ["cancelled,", "technical fault, or", "[weather too bad,", "or notice refused]"], anchor="end")
 
     c.path([(1000, 335), (890, 335)], head="solid")
     c.lines(945, 312, ["control", "link lost"], gap=1.1)

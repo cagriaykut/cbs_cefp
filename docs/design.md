@@ -1,6 +1,6 @@
 # Design: defibrillator drones for İstanbul
 
-GMT 352 final project. Draft, 22 December 2026.
+GMT 352 final project. Çağrı AYKUT, 2240787049. 22 December 2026.
 
 When someone's heart stops, this system chooses the drone that can reach them soonest without crossing a no-fly zone, alerts trained volunteers nearby, and records every time. Health planners use those records to see where help arrives too late and where the next drone base should go. The drone carries an AED (automated external defibrillator), a device that talks an untrained person through giving a shock.
 
@@ -89,7 +89,7 @@ The ambulance crew takes the patient to a hospital if needed. It then reports wh
 
 Quality requirements:
 
-- **Speed.** Choosing a drone takes less than 2 seconds. In my test on artificial points, the same kind of query matched 2,000 emergencies in 0.4 seconds.
+- **Speed.** Choosing a drone takes less than 2 seconds. In the finished database Q1 needs about 0.05 seconds.
 - **Units.** All geometry is stored in EPSG:5254 (TUREF / TM30), so distances come out in metres.
 - **Repeatable.** Scripts rebuild the whole database, and a fixed random seed gives the same rows every time.
 - **Size.** Every table has at least 200 rows, as the brief asks.
@@ -103,36 +103,39 @@ Quality requirements:
 
 | Table | One row is | Foreign keys to | Rows | Data |
 |---|---|---|---|---|
-| `area` | a district or a neighbourhood | `area` (its district) | about 1,000 | real |
+| `area` | a district or a neighbourhood | `area` (its district) | 1,003 | real |
 | `population_group` | the residents of one sex and age group in one district and year | `area` | 1,482 | real |
-| `health_facility` | a family health centre or hospital | `area` | about 1,340 | real |
+| `health_facility` | a family health centre or hospital | `area` | 1,350 | real |
 | `drone_base` | a place where drones stand, or a planned one | `health_facility` | 205 | artificial |
 | `drone` | one drone | `drone_base` | 220 | artificial |
 | `aed` | one defibrillator | `drone`, when it is fitted to one | 260 | artificial |
 | `no_fly_zone` | an area closed to the drones for a period | none | 347 | 47 real positions, 300 artificial |
-| `emergency` | a call about a suspected arrest | `area` | about 25,000 | artificial |
-| `drone_mission` | one attempt to send a drone | `emergency`, `drone`, `aed` | about 25,000 | artificial |
-| `ambulance_run` | one ambulance sent to an emergency | `emergency`, `health_facility` (hospital) | about 25,000 | artificial |
+| `emergency` | a call about a suspected arrest | `area` | 25,207 | artificial |
+| `drone_mission` | one attempt to send a drone | `emergency`, `drone`, `aed` | 25,207 | artificial |
+| `ambulance_run` | one ambulance sent to an emergency | `emergency`, `health_facility` (hospital) | 25,952 | artificial |
 | `volunteer` | a certified first aider | none | 2,000 | artificial |
-| `volunteer_alert` | one alert to one volunteer | `emergency`, `volunteer` | about 80,000 | artificial |
+| `volunteer_alert` | one alert to one volunteer | `emergency`, `volunteer` | 62,266 | artificial |
 
 Choices worth explaining:
 
 - **Districts and neighbourhoods share one table.** A separate district table would have only 39 rows, and the brief asks for at least 200 in every table. Each neighbourhood row points to the row of its district.
 - **Population belongs to districts.** The official file has no neighbourhood figures.
 - **`area_id` is stored although the coordinates already give it.** This makes district totals quick, and a trigger fills it in so the two cannot disagree. Other facts that can be calculated are not stored. "On a mission", for example, comes from the open missions, and the expected end of a flight comes from the route and the speed.
+- **The clock stands still.** The artificial year ends on 31 December 2025, so the function `system_now()` always answers 1 January 2026, 12:00. A live system would return the real time there.
 
 The database enforces the rules itself where it can:
 
 | Rule | How |
 |---|---|
 | R3 ready drones | View `drone_readiness`: ready or not, and the reason |
+| R5 flight notice before take-off | `CHECK` constraint: no launch without a notice, a route, a drone and an AED |
 | R9 one mission at a time | Exclusion constraint: two missions of one drone cannot overlap in time |
-| R10 times in order | `CHECK` constraints |
+| R10 times in order | `CHECK` constraints, and a trigger for the time of the call, which is in another table |
+| R11 volunteer's place rounded to 100 m | `CHECK` constraint |
 | R12 neighbourhood from coordinates | Trigger |
 | Only allowed codes (status, colour, finding) | `CHECK` constraints |
 
-Every geometry column has a spatial index (GiST).
+Every geometry column has a spatial index (GiST). Three more views keep the queries short: `district` (residents, and whether it is rural), `unreached_arrest` (the answer of Q5) and `sdg_share` (the answer of Q7).
 
 ## 7. Behaviour
 
@@ -160,13 +163,15 @@ Every geometry column has a spatial index (GiST).
 | Q6 | Which family health centres should get the next bases? | Rank new base sites | Two-factor score from the Scopus paper |
 | Q7 | How large is the cardiac arrest part of SDG 3.4.1 in each district, for women and men? | Report share of SDG 3.4.1 | WHO formula |
 
+The queries are in [04_queries.sql](../sql/04_queries.sql), and [results.md](results.md) explains the answers.
+
 **Q1 and Q2 work together.** Q1 finds the quickest drone with a clear straight path. If a nearer drone was skipped because a zone is in its way, Q2 finds that drone's way round. The quicker of the two flies.
 
 **Expected minutes** are 1:20 to take off [1], plus route length divided by speed, plus 1:02 to lower the AED (my estimate from [1]).
 
 **Five minutes** in Q5 is counted from the drone request. Take-off and lowering leave 158 seconds of flight, which is 2.1 km at 48 km/h.
 
-**Q6 scores a site** by two factors, each scaled from 0 to 1: how many treated arrests it would newly bring within 5 minutes, and how long the ambulance took to reach those arrests. In the city both count 50%. In rural districts the delay counts 80%. Both weightings come from the Scopus paper [7]. The two scores cannot be compared with each other, so there are two lists, city and rural, with up to ten sites each. A site closer than 2.1 km to a better one is skipped, so the sites do not overlap. "Rural" means fewer than 300 residents per km² (my assumption): Şile (64), Çatalca (71) and Silivri (276).
+**Q6 scores a site** by two factors, each scaled from 0 to 1: how many treated arrests it would newly bring within 5 minutes, and how long the ambulance took to reach those arrests. In the city both count 50%. In rural districts the delay counts 80%. Both weightings come from the Scopus paper [7]. The two scores cannot be compared with each other, so there are two lists, city and rural, with up to ten sites each. A site needs at least 5 such arrests, because the average delay of two or three is only chance. A site closer than 2.1 km to a better one is skipped. "Rural" means fewer than 300 residents per km² (my assumption): Şile (64), Çatalca (71) and Silivri (276).
 
 **Q7 follows WHO's steps** [5] for each of the eight age groups from 30–34 to 65–69:
 
@@ -188,9 +193,9 @@ Only deaths with a cause on the SDG list count (ICD-10 codes I00–I99, C00–C9
 | [District borders](https://www.geoboundaries.org) | geoBoundaries, ODbL 1.0 | 3.9 MB | Districts in `area` |
 | [Airports and heliports](https://ourairports.com/data/) | OurAirports, public domain | 12.8 MB | `no_fly_zone` |
 
-**The health file needs cleaning.** The neighbourhood names "19 Mayıs" and "15 Temmuz" have turned into dates. Some rows marked as hospitals are not hospitals, and one hospital can have several rows. After cleaning I expect 1,054 family health centres and about 290 hospitals.
+**The health file needs cleaning.** The neighbourhood names "19 Mayıs" and "15 Temmuz" have turned into dates. Some rows marked as hospitals are not hospitals, and one hospital can have several rows. After cleaning, 1,054 family health centres and 296 hospitals are left. The [data notes](../data/README.md) list every error.
 
-**Neighbourhood borders are my estimate.** I found no open file with them, but there are about 20,000 points whose neighbourhood is known: health facilities and neighbourhood offices. Each place gets the neighbourhood of the nearest such point. I tested this on the health facilities, and it was right for 89%.
+**Neighbourhood borders are my estimate.** I found no open file with them, but there are about 20,000 points whose neighbourhood is known: health facilities and neighbourhood offices. Each place gets the neighbourhood of the nearest such point. I tested this on every fifth health facility, and it was right for 88%.
 
 ### Artificial data: one year, 2025
 
@@ -209,25 +214,29 @@ Only deaths with a cause on the SDG list count (ICD-10 codes I00–I99, C00–C9
 | Stopped after take-off | 19% of launches | [1] |
 | AED used before the ambulance came | one third of the treated arrests where the drone was first | [1] |
 | Ambulance arrival | median 7.5 minutes in the city, 20 in the three rural districts | City from [2]; rural is my assumption, because [2] only says "within 30" |
-| Bases, drones, AEDs | 205 (80 active, 100 planned, 25 closed), 220, 260 | My assumption |
-| Volunteers | 2,000, of whom 35% accept an alert | My assumption |
+| Bases, drones, AEDs | 205 (80 active, 100 planned, 25 closed), 220, 260. Every district gets one active base first. The others stand at random centres, at least 1.5 km from the next active base | My assumption |
+| After a flight | One hour to fit a new AED and charge the battery. A delivered AED is back after one day | My assumption |
+| Caller alone, second ambulance | Half of the calls, 3% of the calls | My assumption |
+| Volunteers | 2,000, of whom 35% accept an alert and walk 2 m/s | My assumption |
 | No-fly zones | 5 km around four airports, 1.5 km around one airfield, 300 m around 42 heliports, and 300 temporary zones lasting from 3 hours to 30 days | Positions real, sizes my assumption |
 
 **Where a call is placed.** I draw age and sex first, then a district in proportion to its residents of that age and sex, then a spot within 500 m of a random pharmacy there. Pharmacies stand where people live, so calls do not land in forests or the sea. Volunteers are placed the same way.
 
 **Differences I plant on purpose.** Each district gets a hidden risk between 0.7 and 1.3 times the average. Q7 has to find these differences again, so I can test the query against a known answer.
 
-**Dry run.** Before fixing these numbers I tried a simpler version on the real map, with 12,600 calls and 80 bases:
+**What came out.** This happened to the drone requests of the year:
 
-| Result of the dry run | Share of calls |
+| Result | Share of calls |
 |---|---|
-| Reached by a straight path | 78% |
-| Quicker with a detour (saves 47 seconds in the median case) | 1% |
-| Patient inside a permanent no-fly zone | 16% |
-| Patient inside a temporary zone | 3% |
-| No base in range | 2% |
+| AED delivered | 36% |
+| Bad weather | 17% |
+| Patient inside a closed zone | 16% |
+| Cancelled before take-off | 12% |
+| Stopped after take-off | 9% |
+| Technical fault | 7% |
+| No route in range | 3% |
 
-An active base could reach 65% of calls in the city and 46% in rural districts within 5 minutes, so the planner has real gaps to look for. In Sweden, closed airspace and no-delivery zones stopped about 26% of calls [1], so my 19% inside a zone is not extreme.
+An active base could reach 64% of the treated arrests in the city and 37% in rural districts within 5 minutes, so the planner has real gaps to look for. In Sweden, closed airspace and no-delivery zones stopped about 26% of calls [1], so my 16% inside a zone is not extreme.
 
 ## 10. What I take from the papers
 
@@ -281,20 +290,22 @@ Ethical choices:
 
 ## 13. Build plan
 
-| Step | Result |
-|---|---|
-| 1. Save the five open files | `data/`, with source and licence of each |
-| 2. Create tables, rules and indexes | `sql/01_schema.sql` |
-| 3. Load and clean the real data | `sql/02_load_real.sql` |
-| 4. Create the artificial year | `sql/03_simulate.sql` |
-| 5. Run the checks below | `sql/04_checks.sql` |
-| 6. Write and explain the seven queries | `sql/05_queries.sql` |
-| 7. Make four maps in QGIS: overview, 5-minute coverage, minutes saved, new sites | `maps/` |
-| 8. Write the report, at most 10 pages | `report/` |
+| Step | Result | State |
+|---|---|---|
+| 1. Save the five open files | `data/`, with source and licence of each | Done |
+| 2. Create tables, rules and indexes | `sql/01_schema.sql` | Done |
+| 3. Load and clean the real data | `sql/02_load_real.sql` | Done |
+| 4. Create the artificial year | `sql/03_simulate.sql` | Done |
+| 5. Write and explain the seven queries | `sql/04_queries.sql`, `docs/results.md` | Done |
+| 6. Run the checks below | `sql/05_checks.sql` | Done |
+| 7. Make four maps in QGIS: overview, 5-minute coverage, minutes saved, new sites | `maps/` | Next |
+| 8. Write the report, at most 10 pages | `report/` | |
+
+`sql/build.sql` runs steps 2 to 6 in one go.
 
 The report is due on **Sunday 27 December 2026 at 23:59**.
 
-The build counts as finished when all of these are true:
+The build counts as finished when all of these are true. They are, and [results.md](results.md#checks) shows the results.
 
 - Every table has at least 200 rows.
 - The 2025 population adds up to 15,754,053.
